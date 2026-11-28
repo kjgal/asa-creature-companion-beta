@@ -130,3 +130,6 @@ November 26 review: refreshed Concavenator and Veilwyn guides; added both genera
 
 
 November 27 review: limited overview/provenance refresh for Cerberax and Gargantar; preserved existing detailed guide/encounter records, original full-guide checked dates and supplied video metadata. Added availability-only notes using verified Scorched Earth presence; typical terrain remains pending. All 203 catalogue entries now have a general habitat/availability reply and all 203 have written guides, but this is not complete habitat or guide validation. Aberration notes remain 41. No new creature added. Source restrictions and ambiguous special-tame steps: audit/guide-review-2026-11-27.json.
+
+
+November 28 review: refreshed Ankylosaurus/Doedicurus knockout guides and expanded their terse general terrain notes; added their information records. Added announcement-only future Mosasaurus TLC notice, preserving its current method and full-guide checked date. Current official Crunch 534 previews Silvanor/Vitryon for December 10, not current catalogue additions. Coverage remains 203 written guides and 203 general habitat/availability replies (validation incomplete), with 41 Aberration notes. Exact native Aberrant regions and radiation differences remain pending. Sources, checks and limitations: audit/guide-review-2026-11-28.json.

@@ -2105,3 +2105,8 @@ for(const name of ["Concavenator","Veilwyn"])creatureCatalogue.find(c=>c.name===
 
 // November 27: limited overview and availability review, not complete method revalidation.
 for(const name of ["Cerberax","Gargantar"])creatureCatalogue.find(c=>c.name===name).overviewReviewed="2026-11-27";
+
+
+// November 28: guide reviews and separately scoped future announcement.
+for(const name of ["Ankylosaurus","Doedicurus"])creatureCatalogue.find(c=>c.name===name).guideReviewed="2026-11-28";
+creatureCatalogue.find(c=>c.name==="Mosasaurus").announcementReviewed="2026-11-28";

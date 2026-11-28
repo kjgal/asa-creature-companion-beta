@@ -1,0 +1,82 @@
+{
+  "reviewed": "2026-11-28",
+  "baseline": "51e45f302945e313de63e79627ebb21b16fc4d5a",
+  "updatedGuides": [
+    "Ankylosaurus",
+    "Doedicurus"
+  ],
+  "announcementOnlyGuides": [
+    "Mosasaurus"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Ankylosaurus": [
+      [
+        "ARK Community Wiki: Ankylosaurus",
+        "https://ark.wiki.gg/wiki/Ankylosaurus"
+      ],
+      [
+        "Regular Kibble",
+        "https://ark.wiki.gg/wiki/Regular_Kibble"
+      ]
+    ],
+    "Doedicurus": [
+      [
+        "ARK Community Wiki: Doedicurus",
+        "https://ark.wiki.gg/wiki/Doedicurus"
+      ],
+      [
+        "Regular Kibble",
+        "https://ark.wiki.gg/wiki/Regular_Kibble"
+      ]
+    ]
+  },
+  "provenance": "Direct species, Biomes and Spawn entries access returned 403. Individual indexed passages reviewed; full article/revision/contributor and text-similarity comparisons, firsthand official PvE validation and exhaustive ASA map/container checks remain pending. Legacy/mobile/mod numerical tables excluded. No competitor content/code/artwork imported.",
+  "officialReview": {
+    "checked": "2026-11-28",
+    "source": "https://survivetheark.com/",
+    "finding": "Crunch 534 Watt a Wonderful World names Mosasaurus third future TLC winner and previews Silvanor/Vitryon for December 10. No live TLC release or new current creature established.",
+    "access": "Home readable; linked community-crunch-534-watt-a-wonderful-world-r2570 article returned 404."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Ankylosaurus",
+      "Doedicurus"
+    ],
+    "newInfoRecords": [
+      "Ankylosaurus",
+      "Doedicurus"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Ankylosaurus",
+      "https://ark.wiki.gg/wiki/Doedicurus"
+    ],
+    "evidence": "Expanded terse mountain notes using Biomes mountain/Floating Island examples. Exact ASA container coverage pending.",
+    "pending": "Native Aberrant region evidence not sufficiently clear in English indexed extracts; no green/blue/red/surface claim added. Shared Ankylosaurus page differs by ASE/ASA radiation context, so no immunity assertion inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 194,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Replies cover all entries; terrain and guide details still pending in several records."
+  },
+  "pendingResearch": [
+    "Mosasaurus TLC live release and revised mechanics",
+    "Native Aberrant Ankylosaurus/Doedicurus regional footprint",
+    "Full source/revision/contributor and firsthand comparisons; numerical formulas"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new special-tame procedure inferred; earlier unresolved owner confirmations retained without repeating them.",
+  "validation": {
+    "syntax": "All materialized site JavaScript passed node --check.",
+    "interaction": "tests/guide-review-2026-11-28.cjs checks knockout/food/preparation/habitat replies, armor/curl cues, future TLC separation, counts and calculator/rate/source visibility; unrelated records and Mosasaurus current mechanics compared with baseline."
+  },
+  "preserved": "Original art/interface/bubbles, detailed encounters, anonymous suggestions including Tek Rifle, centralized About credits and metadata-only creature/food/video URLs, beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+}
