@@ -1,0 +1,64 @@
+{
+  "reviewed": "2026-11-29",
+  "baseline": "941e471378a8d9e330f677d65d0416a341e4f0b9",
+  "updatedGuides": [
+    "Argentavis",
+    "Pteranodon"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Argentavis": [
+      "https://ark.wiki.gg/wiki/Argentavis"
+    ],
+    "Pteranodon": [
+      "https://ark.wiki.gg/wiki/Pteranodon"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, Biomes and Spawn entries reviewed on 2026-11-29; direct pages returned 403.",
+    "asa": "Regular ASA official PvE base species only; legacy/mobile foods and distinct corrupted, event and mod variants excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA container checks and firsthand official PvE testing remain pending. No numerical dosing, timings or effectiveness claims added. No competitor content, datasets, art or code imported."
+  },
+  "officialReview": {
+    "checked": "2026-11-29",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 534: Silvanor/Vitryon coming December 10; Mosasaurus future TLC winner. No additional live creature or replacement TLC method established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Argentavis",
+      "Pteranodon"
+    ],
+    "newInfoRecords": [
+      "Argentavis",
+      "Pteranodon"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "evidence": "Species/biome passages support mountain/cold uplands and beaches/inland examples. Spawn entries index confirms Pteranodon on The Island; exact ASA container and regional assignments remain pending. Mod-namespace results excluded."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Several records remain availability-only or partially verified; complete replies are not complete research."
+  },
+  "pendingResearch": [
+    "Argentavis Rapid Regeneration shortcut in current ASA",
+    "Exhaustive ASA habitat/container checks and firsthand tame validation",
+    "Future TLC releases and upcoming Dragontopia creatures"
+  ],
+  "ownerQuestions": [],
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-11-29.cjs checks both knockout/food/preparation/habitat replies, restraint/escape hazards, counts, rate/source visibility and calculator smoke check; unrelated baseline records compared."
+  },
+  "preserved": "Original artwork, UI/bubbles, detailed encounter records, anonymous Suggested methods including Concavenator Tek Rifle, metadata-only references/videos, beta/noindex/icons/manifest/relative paths and rate refresh workflow/manual fallback. Archived Site untouched."
+}

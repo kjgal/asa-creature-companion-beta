@@ -2110,3 +2110,6 @@ for(const name of ["Cerberax","Gargantar"])creatureCatalogue.find(c=>c.name===na
 // November 28: guide reviews and separately scoped future announcement.
 for(const name of ["Ankylosaurus","Doedicurus"])creatureCatalogue.find(c=>c.name===name).guideReviewed="2026-11-28";
 creatureCatalogue.find(c=>c.name==="Mosasaurus").announcementReviewed="2026-11-28";
+
+// November 29, 2026: reviewed regular flyer guides.
+for(const c of creatureCatalogue)if(["Argentavis","Pteranodon"].includes(c.name))c.guideReviewed="2026-11-29";
