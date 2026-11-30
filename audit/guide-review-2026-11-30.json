@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-11-30",
+  "baseline": "b9f9a4069f3fda5db2425d17b0ae1f74b0c3bcfd",
+  "updatedGuides": [
+    "Tapejara"
+  ],
+  "announcementOnlyGuides": [
+    "Quetzal"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Tapejara": [
+      "https://ark.wiki.gg/wiki/Tapejara",
+      "https://ark.wiki.gg/wiki/Superior_Kibble"
+    ],
+    "Quetzal": [
+      "https://ark.wiki.gg/wiki/Quetzal",
+      "https://survivetheark.com/"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, Biomes and Spawn entries reviewed on 2026-11-30; direct pages returned 403.",
+    "asa": "Regular ASA official PvE base species only. Mobile, mod and distinct event/variant instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA containers and firsthand official PvE validation remain pending. Legacy numerical tables excluded; no competitor prose, datasets, art or code imported."
+  },
+  "officialReview": {
+    "checked": "2026-11-30",
+    "source": "https://survivetheark.com/",
+    "finding": "Crunch 534 still previews Silvanor/Vitryon for December 10 and names Mosasaurus future TLC winner. Its eligibility list marks Quetzalcoatlus and Megalosaurus TLCs upcoming. No new live release established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Tapejara",
+      "Quetzal"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Tapejara",
+      "https://ark.wiki.gg/wiki/Quetzal"
+    ],
+    "evidence": "Biome forest/lava listings and species aerial behavior support typical examples. Spawn entries indexed Scorched Earth Tapejara presence; exact ASA container scope remains pending. No Aberration native/variant or regional inference."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Some entries remain availability-only or partially verified; counts do not establish complete guide or habitat coverage."
+  },
+  "pendingResearch": [
+    "Quetzal live TLC and replacement mechanics",
+    "Honey lure/trap remains anonymous suggested method, not independently verified",
+    "Exhaustive ASA map/container and firsthand comparisons"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "Previously recorded Quetzal practical confirmation remains pending; no new question repeated.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-11-30.cjs exercises Tapejara taming/food/preparation, both habitat replies, upcoming-TLC separation, counts, calculator and reference/rate visibility. Baseline preservation comparison covers unrelated records and Quetzal current method."
+  },
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Tek Rifle and Quetzal honey, source/video metadata and generalized About credits, beta/noindex/assets/icons/manifest, rate workflow and manual fallback. Archived Site untouched."
+}
