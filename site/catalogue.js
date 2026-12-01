@@ -2116,3 +2116,6 @@ for(const c of creatureCatalogue)if(["Argentavis","Pteranodon"].includes(c.name)
 
 // November 30, 2026: guide and announcement review dates.
 for(const c of creatureCatalogue){if(c.name==="Tapejara")c.guideReviewed="2026-11-30";if(c.name==="Quetzal")c.announcementReviewed="2026-11-30";}
+
+// December 1, 2026: reviewed Pelagornis guide.
+for(const c of creatureCatalogue)if(c.name==="Pelagornis")c.guideReviewed="2026-12-01";

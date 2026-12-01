@@ -139,3 +139,6 @@ November 29 review: refreshed Argentavis and Pteranodon knockout guides and expa
 
 
 November 30 review: refreshed Tapejara approach/restraint, feeding and preparation; refined Tapejara and Quetzal general habitats while preserving detailed records. Official Quetzalcoatlus TLC remains upcoming; current Quetzal instructions, checked date and anonymous honey suggestion preserved. No new live creature added. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; this is not full verification. Direct wiki access returned 403; indexed evidence and limitations: audit/guide-review-2026-11-30.json. Checks: tests/guide-review-2026-11-30.cjs.
+
+
+December 1 review: refreshed Pelagornis knockout, bola preparation and fish-food guidance; expanded its general ocean-surface habitat reply while preserving behavior and encounter metadata. Dimorphodon food-reference conflict reviewed but left pending. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full validation remains incomplete. No new live creature or TLC release established by current official Crunch 534. Direct wiki access returned 403; indexed evidence and limitations: audit/guide-review-2026-12-01.json. Checks: tests/guide-review-2026-12-01.cjs.

@@ -1,0 +1,66 @@
+{
+  "reviewed": "2026-12-01",
+  "baseline": "7c4079e9f395f95b96082c40697837eddd4829c2",
+  "updatedGuides": [
+    "Pelagornis"
+  ],
+  "researchedPending": [
+    "Dimorphodon"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Pelagornis": [
+      "https://ark.wiki.gg/wiki/Pelagornis",
+      "https://ark.wiki.gg/wiki/Regular_Kibble",
+      "https://ark.wiki.gg/wiki/Raw_Prime_Fish_Meat"
+    ],
+    "Dimorphodon": [
+      "https://ark.wiki.gg/wiki/Dimorphodon",
+      "https://ark.wiki.gg/wiki/Taming"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed Pelagornis species, food, Biomes and Spawn entries reviewed on 2026-12-01; direct species, Biomes and Spawn entries pages returned 403.",
+    "asa": "Regular ASA official PvE base species; mobile, event and mod instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy numerical tables excluded. No competitor text, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-01",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 534 still previews December 10 Silvanor/Vitryon and future Mosasaurus TLC. Quetzalcoatlus/Megalosaurus remain upcoming. No additional live creature or replacement mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Pelagornis"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Pelagornis",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "evidence": "Species surface-floating behavior, Ocean biome listing and indexed Island Pelican container support typical sea-surface search areas. No exhaustive ASA map footprint or Aberration/native variant inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Dimorphodon species Simple Kibble listing conflicts with older Taming references; no new numerical comparison inferred",
+    "Full source/revision/contributor, ASA containers and firsthand validation",
+    "Future TLC releases and upcoming Dragontopia creatures"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No newly ambiguous special tame added; prior unanswered practical confirmations retained without repeating questions.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-01.cjs checks Pelagornis method, restraint, food/preparation/habitat replies, metadata-only sources, counts, rate/calculator smoke checks; baseline comparison protects unrelated records and existing behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video references and general About credits, beta/noindex/relative assets/icons/manifest, rate refresh workflow/manual fallback. Archived Site untouched."
+}
