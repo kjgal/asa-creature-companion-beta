@@ -142,3 +142,6 @@ November 30 review: refreshed Tapejara approach/restraint, feeding and preparati
 
 
 December 1 review: refreshed Pelagornis knockout, bola preparation and fish-food guidance; expanded its general ocean-surface habitat reply while preserving behavior and encounter metadata. Dimorphodon food-reference conflict reviewed but left pending. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full validation remains incomplete. No new live creature or TLC release established by current official Crunch 534. Direct wiki access returned 403; indexed evidence and limitations: audit/guide-review-2026-12-01.json. Checks: tests/guide-review-2026-12-01.cjs.
+
+
+December 2 review: refreshed regular Megalodon underwater knockout, crossbow preparation and nearby-predator cautions; expanded its general habitat note and separated cave occurrence from tame eligibility. No new creature or live TLC release confirmed. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full guide and habitat verification remains incomplete. Direct wiki access unavailable; indexed evidence and comparison limitations: audit/guide-review-2026-12-02.json. Checks: tests/guide-review-2026-12-02.cjs.

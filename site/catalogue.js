@@ -2119,3 +2119,6 @@ for(const c of creatureCatalogue){if(c.name==="Tapejara")c.guideReviewed="2026-1
 
 // December 1, 2026: reviewed Pelagornis guide.
 for(const c of creatureCatalogue)if(c.name==="Pelagornis")c.guideReviewed="2026-12-01";
+
+// December 2, 2026: reviewed regular Megalodon guide.
+for(const c of creatureCatalogue)if(c.name==="Megalodon")c.guideReviewed="2026-12-02";

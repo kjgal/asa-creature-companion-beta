@@ -1,0 +1,60 @@
+{
+  "reviewed": "2026-12-02",
+  "baseline": "3ae40f813c715895a045523baf2ac217e94a3224",
+  "updatedGuides": [
+    "Megalodon"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Megalodon": [
+      "https://ark.wiki.gg/wiki/Megalodon",
+      "https://ark.wiki.gg/wiki/Module:TamingTable/creatures",
+      "https://ark.wiki.gg/wiki/Weapons",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed Megalodon species, food, Biomes and Spawn entries reviewed on 2026-12-02; direct species, Biomes and Spawn entries access was unavailable.",
+    "asa": "Regular ASA official PvE base species; Alpha, X, Astral, cave, mobile, event and mod variants excluded from these taming instructions.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/depth/container checks and firsthand official PvE testing remain pending. Legacy numerical tables excluded; no competitor text, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-02",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 534 previews Silvanor/Vitryon for December 10 and a future Mosasaurus TLC; Quetzalcoatlus/Megalosaurus listed upcoming. No additional live release or replacement mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Megalodon"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Megalodon",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "evidence": "Species deeper-water/aggression passages, Ocean biome listing and Island ocean-cave container extracts. Cave occurrence not used to infer taming eligibility; no precise depth/map completeness or Aberration region inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partial verification and availability-only notes; research remains incomplete."
+  },
+  "pendingResearch": [
+    "Exact ASA cave/variant tame eligibility and marine depth/container coverage",
+    "Full article/revision/contributor, text-similarity and firsthand official PvE comparisons",
+    "Future TLC and Dragontopia releases"
+  ],
+  "ownerQuestions": [],
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-02.cjs exercises knockout/food/preparation/habitat replies, underwater weapon distinction, reference visibility, coverage and calculator/rate smoke checks. Baseline comparison protects unrelated records and existing behavior."
+  },
+  "preserved": "Original art/interface/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video sources and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
