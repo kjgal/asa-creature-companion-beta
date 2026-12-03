@@ -145,3 +145,6 @@ December 1 review: refreshed Pelagornis knockout, bola preparation and fish-food
 
 
 December 2 review: refreshed regular Megalodon underwater knockout, crossbow preparation and nearby-predator cautions; expanded its general habitat note and separated cave occurrence from tame eligibility. No new creature or live TLC release confirmed. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full guide and habitat verification remains incomplete. Direct wiki access unavailable; indexed evidence and comparison limitations: audit/guide-review-2026-12-02.json. Checks: tests/guide-review-2026-12-02.cjs.
+
+
+December 3 review: refreshed Dunkleosteus and Anglerfish underwater knockout guides, food alternatives, equipment and encounter cautions; expanded both general deep-water habitat notes. No armor multiplier, ammunition count or Aberrant Anglerfish region inferred. No new live creature or TLC release confirmed. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full verification remains incomplete. Indexed evidence and access/comparison limitations: audit/guide-review-2026-12-03.json. Checks: tests/guide-review-2026-12-03.cjs.

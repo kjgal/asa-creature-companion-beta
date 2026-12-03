@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-03",
+  "baseline": "5eba5e34011baec56a2fa0c821b57a4eb6f26459",
+  "updatedGuides": [
+    "Dunkleosteus",
+    "Anglerfish"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Dunkleosteus": [
+      "https://ark.wiki.gg/wiki/Dunkleosteus",
+      "https://ark.wiki.gg/wiki/Module:TamingTable/creatures",
+      "https://ark.wiki.gg/wiki/Superior_Kibble"
+    ],
+    "Anglerfish": [
+      "https://ark.wiki.gg/wiki/Anglerfish",
+      "https://ark.wiki.gg/wiki/Kibble"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, Biomes and Spawn entries reviewed on 2026-12-03; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base species only; X, Aberrant, mission, event, mobile and mod instructions excluded from this tame route.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/depth/container checks and firsthand official PvE testing remain pending. Shared legacy numerical tables excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-03",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 534 continues December 10 Silvanor/Vitryon previews and future Mosasaurus TLC; Quetzalcoatlus/Megalosaurus listed upcoming. No additional live creature or replacement mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Dunkleosteus",
+      "Anglerfish"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Dunkleosteus",
+      "https://ark.wiki.gg/wiki/Anglerfish",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "evidence": "Species deep-water behavior, Ocean/deep-ocean biome lists and indexed Dunkleosteus/DarkWaterAngler containers support typical marine notes. Precise ASA footprint not inferred.",
+    "pending": "Aberrant Anglerfish is documented, but green/Fertile, blue/Bioluminescent, red/Element or surface container evidence was not clear enough; mod namespace results excluded."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partially verified guides and availability-only notes; research remains incomplete."
+  },
+  "pendingResearch": [
+    "Dunkleosteus ASA hit-location/armor details; legacy prose and damage table require separate verification",
+    "Aberrant Anglerfish regions and exact ASA depth/map containers",
+    "Full source/revision/contributor and firsthand official PvE comparisons"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new ambiguous special taming procedure introduced.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-03.cjs checks both knockout/food/preparation/habitat replies, underwater cautions, source visibility, counts and calculator/rate smoke checks; baseline comparison preserves unrelated records and existing behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video URLs and general About credits, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
