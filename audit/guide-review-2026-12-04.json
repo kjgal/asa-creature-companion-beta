@@ -1,0 +1,57 @@
+{
+  "reviewed": "2026-12-04",
+  "baseline": "c137582eee27ee6a42fe37e8976ef8e515a328ed",
+  "updatedGuides": [
+    "Plesiosaur"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Plesiosaur": [
+      "https://ark.wiki.gg/wiki/Plesiosaur",
+      "https://ark.wiki.gg/wiki/Superior_Kibble",
+      "https://ark.wiki.gg/wiki/Crossbow",
+      "https://ark.wiki.gg/wiki/Deep_Ocean",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed Plesiosaur species, food, Biomes and Spawn entries reviewed on 2026-12-04; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base species only; cave, mission, event, mobile and mod instructions excluded from this tame route.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/depth/container checks and firsthand official PvE testing remain pending. Shared legacy numerical tables excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-04",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 534 still previews December 10 Silvanor/Vitryon and future Mosasaurus TLC; Quetzalcoatlus/Megalosaurus listed upcoming. No additional live release or replacement mechanics established; December 4 voting date does not itself establish a winner or release."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Plesiosaur"
+    ],
+    "addedAberration": [],
+    "evidence": "Species deep-water passages, Biomes cave-approach context, Deep Ocean species listing and indexed DarkWater Plesiosaur container. Cave occurrence not treated as tame eligibility; exact ASA depth/map footprint pending."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Plesiosaur depth boundaries, traps and cave eligibility in current ASA",
+    "Full source/revision/contributor, map/container and firsthand comparisons",
+    "Upcoming TLC and Dragontopia release confirmations"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new special taming steps introduced; prior unanswered practical confirmations retained without repeating questions.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-04.cjs checks Plesiosaur knockout/food/preparation/habitat replies, torpor/depth cautions, visibility/count/rate/calculator smoke checks. Baseline comparison preserves unrelated records and existing detailed behavior."
+  },
+  "preserved": "Original artwork/UI/bubbles, detailed encounter records, anonymous suggestions including Concavenator Tek Rifle, metadata-only species/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}

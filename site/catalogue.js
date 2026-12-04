@@ -2125,3 +2125,6 @@ for(const c of creatureCatalogue)if(c.name==="Megalodon")c.guideReviewed="2026-1
 
 // December 3, 2026: reviewed regular aquatic guides.
 for(const c of creatureCatalogue)if(["Dunkleosteus","Anglerfish"].includes(c.name))c.guideReviewed="2026-12-03";
+
+// December 4, 2026: reviewed regular Plesiosaur guide.
+for(const c of creatureCatalogue)if(c.name==="Plesiosaur")c.guideReviewed="2026-12-04";

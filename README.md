@@ -148,3 +148,6 @@ December 2 review: refreshed regular Megalodon underwater knockout, crossbow pre
 
 
 December 3 review: refreshed Dunkleosteus and Anglerfish underwater knockout guides, food alternatives, equipment and encounter cautions; expanded both general deep-water habitat notes. No armor multiplier, ammunition count or Aberrant Anglerfish region inferred. No new live creature or TLC release confirmed. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full verification remains incomplete. Indexed evidence and access/comparison limitations: audit/guide-review-2026-12-03.json. Checks: tests/guide-review-2026-12-03.cjs.
+
+
+December 4 review: refreshed regular Plesiosaur underwater knockout preparation, food alternatives and torpor-monitoring guidance; expanded its general deep-ocean/cave-approach habitat note. Exact depth limits, trapping and cave tame eligibility remain pending. No new live creature or TLC release established by current official Crunch 534. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; verification remains incomplete. Sources and access/comparison limitations: audit/guide-review-2026-12-04.json. Checks: tests/guide-review-2026-12-04.cjs.
