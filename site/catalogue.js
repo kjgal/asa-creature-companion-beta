@@ -2128,3 +2128,6 @@ for(const c of creatureCatalogue)if(["Dunkleosteus","Anglerfish"].includes(c.nam
 
 // December 4, 2026: reviewed regular Plesiosaur guide.
 for(const c of creatureCatalogue)if(c.name==="Plesiosaur")c.guideReviewed="2026-12-04";
+
+// December 5, 2026: regular Manta guide and Allosaurus announcement dates.
+for(const c of creatureCatalogue){if(c.name==="Manta")c.guideReviewed="2026-12-05";if(c.name==="Allosaurus")c.announcementReviewed="2026-12-05";}

@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-05",
+  "baseline": "c1f65310f851dc1859d4b26b3388532dabfb7917",
+  "updatedGuides": [
+    "Manta"
+  ],
+  "announcementOnlyGuides": [
+    "Allosaurus"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Manta": [
+      "https://ark.wiki.gg/wiki/Manta",
+      "https://ark.wiki.gg/wiki/AnglerGel",
+      "https://ark.wiki.gg/wiki/Bug_Repellant",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "Allosaurus": [
+      "https://survivetheark.com/"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed Manta species, AnglerGel, Bug Repellant, Biomes and Spawn entries reviewed on 2026-12-05; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base species where encounter eligibility permits taming; Aberrant, cave, mission, event, mobile and mod instructions excluded from this route.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy numerical tables and single-player-only tactics excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-05",
+    "source": "https://survivetheark.com/",
+    "finding": "Crunch 535 Prepare to Soar names Allosaurus fourth future TLC winner; fifth selection due December 18. Dragontopia remains coming December 10. No new live creature or replacement TLC method established.",
+    "access": "Official home announcement readable; linked article access unavailable."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Manta"
+    ],
+    "addedAberration": [],
+    "preservedAberration": [
+      "Existing Aberrant Manta green/Fertile waters note"
+    ],
+    "evidence": "Species offshore/group behavior, Ocean/Underwater biome listing and indexed DeepWater Manta containers support general marine examples; no new regional or cave eligibility inference."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Manta feeding interval conflicts and Basilosaurus-escort tactic (wiki marks single-player testing)",
+    "Current official PvE traps and complete habitat/container checks",
+    "Allosaurus live TLC release and replacement mechanics"
+  ],
+  "ownerQuestions": [
+    "On current official PvE, do Mantas following a Basilosaurus stay calm while you feed them, or does feeding or contact trigger the group?"
+  ],
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-05.cjs checks passive/food/preparation/habitat replies, retained Aberrant note, future Allosaurus TLC/current guide separation, coverage/source/rate/calculator smoke checks; baseline comparison preserves unrelated records and detailed behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
