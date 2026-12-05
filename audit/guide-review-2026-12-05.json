@@ -63,5 +63,10 @@
     "syntax": "All materialized site JavaScript checked with node --check.",
     "interaction": "tests/guide-review-2026-12-05.cjs checks passive/food/preparation/habitat replies, retained Aberrant note, future Allosaurus TLC/current guide separation, coverage/source/rate/calculator smoke checks; baseline comparison preserves unrelated records and detailed behavior."
   },
-  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Concavenator Tek Rifle, metadata-only creature/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched.",
+  "publication": {
+    "sourceCommit": "32361b040d6215de50d21747ca7eb1603249111d",
+    "firstRun": 47527910771,
+    "result": "Initial Pages deployment failed after upload; failed-job retry uploaded a second github-pages artifact and then rejected duplicate artifact names. This audit-only commit starts a clean workflow run; verify its result separately."
+  }
 }
