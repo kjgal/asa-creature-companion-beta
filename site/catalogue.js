@@ -2131,3 +2131,6 @@ for(const c of creatureCatalogue)if(c.name==="Plesiosaur")c.guideReviewed="2026-
 
 // December 5, 2026: regular Manta guide and Allosaurus announcement dates.
 for(const c of creatureCatalogue){if(c.name==="Manta")c.guideReviewed="2026-12-05";if(c.name==="Allosaurus")c.announcementReviewed="2026-12-05";}
+
+// December 6, 2026: reviewed regular Liopleurodon guide.
+for(const c of creatureCatalogue)if(c.name==="Liopleurodon")c.guideReviewed="2026-12-06";

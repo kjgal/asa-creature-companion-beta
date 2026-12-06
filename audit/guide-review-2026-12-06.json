@@ -1,0 +1,73 @@
+{
+  "reviewed": "2026-12-06",
+  "baseline": "4b9f7d935fd48a7966b6ac5ccb01a92a93e6463a",
+  "updatedGuides": [
+    "Liopleurodon"
+  ],
+  "habitatOnlyReviews": [
+    "Tusoteuthis"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Liopleurodon": [
+      "https://ark.wiki.gg/wiki/Liopleurodon",
+      "https://ark.wiki.gg/wiki/Giant_Bee_Honey"
+    ],
+    "Tusoteuthis": [
+      "https://ark.wiki.gg/wiki/Tusoteuthis"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, honey, Biomes and Spawn entries reviewed on 2026-12-06; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base species where eligible; Alpha, mission, special cave, mobile and mod instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy quantities, intervals and buff formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-06",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 535 retains future Allosaurus TLC selection and December 10 Dragontopia launch. No additional live creature or replacement TLC mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Liopleurodon",
+      "Tusoteuthis"
+    ],
+    "addedAberration": [],
+    "evidence": "Species ocean behavior, Trench biome list and indexed DarkWater_Lio/Tuso containers support deep-water/trench examples. No exact map/depth footprint or Aberration region inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "publicationRecovery": {
+    "baseline": "4b9f7d935fd48a7966b6ac5ccb01a92a93e6463a",
+    "verifiedSuccessfulRuns": [
+      47654722890,
+      47605598075,
+      47579127800
+    ],
+    "finding": "Later Pages runs succeeded for the December 5 saved revision; previous transient publishing blocker resolved."
+  },
+  "pendingResearch": [
+    "Liopleurodon exact tame/buff durations and feeding intervals; species warns interval table is incorrect",
+    "Exhaustive official ASA map/container and full source/revision/contributor comparisons",
+    "Upcoming live TLC/Dragontopia releases; prior owner practical questions remain pending"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "Existing Tusoteuthis anonymous confirmation retained; no repeated question or new unverified special route introduced.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-06.cjs exercises passive honey feeding, preparation, both habitat replies, TLC/current-method separation, counts/source/rate/calculator checks; baseline comparison protects Tusoteuthis guide and detailed records."
+  },
+  "preserved": "Original art/UI/bubbles, detailed encounters, anonymous suggestions including Tek Rifle and Tusoteuthis wild-grab confirmation, metadata-only creature/food/video sources and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
