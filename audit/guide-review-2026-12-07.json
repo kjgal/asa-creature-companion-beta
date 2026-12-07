@@ -1,0 +1,68 @@
+{
+  "reviewed": "2026-12-07",
+  "baseline": "b74f0090afb75f218115da7ac5bbb5ba66818ec4",
+  "updatedGuides": [
+    "Diplocaulus",
+    "Dimetrodon"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Diplocaulus": [
+      "https://ark.wiki.gg/wiki/Diplocaulus",
+      "https://ark.wiki.gg/es/wiki/Diplocaulus",
+      "https://ark.wiki.gg/wiki/Simple_Kibble"
+    ],
+    "Dimetrodon": [
+      "https://ark.wiki.gg/wiki/Dimetrodon",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, kibble, Biomes and Spawn entries reviewed on 2026-12-07; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base-species tame route only; distinct Aberrant, mission, event, mobile and mod instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy quantities, timings and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-07",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 535 retains future Allosaurus TLC and December 10 Dragontopia launch. No additional live creature or replacement mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Diplocaulus",
+      "Dimetrodon"
+    ],
+    "recheckedAberration": [
+      "Diplocaulus",
+      "Dimetrodon"
+    ],
+    "addedAberration": [],
+    "evidence": "Species/Swamp biome evidence and regular SwampWater containers; Aberration TwitchBioWater lists both Aberrant variants. Blue-water text preserved; no extra regions inferred. Mod-namespace results excluded."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 41,
+    "qualification": "Counts include partial verification and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Complete ASA map/container and green/red/surface footprint",
+    "Exact food/torpor/time formulas and firsthand official PvE methods",
+    "Future live TLC and Dragontopia releases"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No ambiguous special tame introduced; unverified wild carry tactics excluded.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-07.cjs checks both knockout/food/preparation/habitat replies, retained Aberrant blue notes, health/torpor cautions, visibility/count/rate/calculator checks; baseline comparison protects unrelated records and detailed behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed records, anonymous suggestions including Concavenator Tek Rifle, metadata-only species/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}

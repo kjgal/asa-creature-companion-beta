@@ -157,3 +157,6 @@ December 5 review: refreshed Manta conscious AnglerGel feeding, preparation and 
 
 
 December 6 review: refreshed Liopleurodon conscious honey feeding, preparation and damage/disappearance caution; expanded Liopleurodon and Tusoteuthis general habitats with trench examples. Preserved Tusoteuthis anonymous wild-grab report and current guide; Liopleurodon future TLC remains announcement-only. No new live creature or TLC release confirmed by Crunch 535 review. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full verification remains incomplete. Sources/limitations: audit/guide-review-2026-12-06.json. Checks: tests/guide-review-2026-12-06.cjs.
+
+
+December 7 review: refreshed Diplocaulus and Dimetrodon knockout guides, food alternatives and escape/health/torpor preparation; refined general wetland habitats and rechecked their existing Aberrant blue/Bioluminescent water notes. No additional regional distribution inferred. No new live creature or TLC release confirmed by current Crunch 535. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full verification remains incomplete. Sources/limitations: audit/guide-review-2026-12-07.json. Checks: tests/guide-review-2026-12-07.cjs.
