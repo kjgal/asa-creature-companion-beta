@@ -1,0 +1,65 @@
+{
+  "reviewed": "2026-12-08",
+  "baseline": "76102468c296361fff2ec8804df052fdb35b8590",
+  "updatedGuides": [
+    "Beelzebufo",
+    "Kaprosuchus"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Beelzebufo": [
+      "https://ark.wiki.gg/wiki/Beelzebufo",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "Kaprosuchus": [
+      "https://ark.wiki.gg/wiki/Kaprosuchus",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, kibble, Biomes and Spawn entries reviewed on 2026-12-08; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base-species tame route; Aberrant, mission, event, mobile and mod instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy quantities, timings and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-08",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 535 still previews December 10 Dragontopia and future Allosaurus TLC. No additional live creature or revised TLC method established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Beelzebufo",
+      "Kaprosuchus"
+    ],
+    "addedAberration": [
+      "Beelzebufo"
+    ],
+    "evidence": "Species swamp/pond behavior, Swamp biome list and regular SwampWater containers. Aberration TwitchBioWater lists Aberrant Beelzebufo. No green/Fertile, red/Element or surface presence inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 196,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 42,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Current official PvE trap dimensions and deliberate Kaprosuchus grab tactics",
+    "Complete ASA map/container and additional Aberration regions",
+    "Numerical formulas, full source/revision/contributor and firsthand comparisons"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new special procedure or unverified player suggestion promoted; routine knockout routes retained.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-08.cjs checks both knockout/food/preparation/habitat replies, new Aberrant blue note, encounter hazards, counts/source/rate/calculator checks; baseline comparison protects unrelated records and detailed behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed records, anonymous suggestions including Concavenator Tek Rifle, metadata-only species/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}

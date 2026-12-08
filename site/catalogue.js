@@ -2137,3 +2137,6 @@ for(const c of creatureCatalogue)if(c.name==="Liopleurodon")c.guideReviewed="202
 
 // December 7, 2026: reviewed regular swamp guides.
 for(const c of creatureCatalogue)if(["Diplocaulus","Dimetrodon"].includes(c.name))c.guideReviewed="2026-12-07";
+
+// December 8, 2026: reviewed regular swamp guides.
+for(const c of creatureCatalogue)if(["Beelzebufo","Kaprosuchus"].includes(c.name))c.guideReviewed="2026-12-08";

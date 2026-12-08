@@ -160,3 +160,6 @@ December 6 review: refreshed Liopleurodon conscious honey feeding, preparation a
 
 
 December 7 review: refreshed Diplocaulus and Dimetrodon knockout guides, food alternatives and escape/health/torpor preparation; refined general wetland habitats and rechecked their existing Aberrant blue/Bioluminescent water notes. No additional regional distribution inferred. No new live creature or TLC release confirmed by current Crunch 535. Coverage remains 203 written guides, 196 information records, 203 general habitat/availability replies and 41 Aberration notes; full verification remains incomplete. Sources/limitations: audit/guide-review-2026-12-07.json. Checks: tests/guide-review-2026-12-07.cjs.
+
+
+December 8 review: refreshed Beelzebufo and Kaprosuchus knockout guides, food alternatives and torpor/leap/grab cautions; expanded general habitats and added an Aberrant Beelzebufo blue/Bioluminescent water note. Kaprosuchus shaded-pond example is specific to Scorched Earth; no all-map implication. No new live creature or TLC release confirmed by current Crunch 535. Coverage remains 203 written guides, 196 information records and 203 general habitat/availability replies; Aberration notes increase to 42. Full verification remains incomplete. Sources/limitations: audit/guide-review-2026-12-08.json. Checks: tests/guide-review-2026-12-08.cjs.
