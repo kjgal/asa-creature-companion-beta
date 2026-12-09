@@ -1,0 +1,69 @@
+{
+  "reviewed": "2026-12-09",
+  "baseline": "a3354ce0ce1ebb49dacb48cce42bb08a1202ce8b",
+  "updatedGuides": [
+    "Sarco",
+    "Baryonyx"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Sarco": [
+      "https://ark.wiki.gg/wiki/Sarco",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "Baryonyx": [
+      "https://ark.wiki.gg/wiki/Baryonyx",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, Regular Kibble, Biomes and Spawn entries reviewed on 2026-12-09; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base-species knockout route; separate Aberrant habitat evidence does not verify variant taming. Mission, event, mobile and mod instructions excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy quantities, timings and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-09",
+    "source": "https://survivetheark.com/index.php?/forums/topic/774420-community-crunch-535-prepare-to-soar/",
+    "finding": "Current Crunch 535 previews December 10 Dragontopia and names Allosaurus as a future TLC winner. No additional live creature or implemented TLC mechanics established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Sarco",
+      "Baryonyx"
+    ],
+    "addedAberration": [
+      "Sarco",
+      "Baryonyx"
+    ],
+    "addedInfo": [
+      "Baryonyx"
+    ],
+    "evidence": "River/Swamp biome entries support regular-species water margins. Aberration TwitchBioWater lists both Aberrant variants; TwitchFertileWater and TwitchFertileWaterCave3 additionally list Aberrant Sarco. No red/Element or surface presence inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 197,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Complete ASA map/container and additional Aberration regions",
+    "Current official PvE trap dimensions and variant taming checks",
+    "Numerical formulas, full source/revision/contributor and firsthand comparisons"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new special procedure or unverified player suggestion promoted; routine knockout routes retained.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-09.cjs checks both knockout/food/preparation/habitat replies, distinct Aberrant green/blue notes, encounter hazards, counts/source/rate/calculator checks; baseline comparison protects unrelated records and detailed behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed records, anonymous suggestions including Concavenator Tek Rifle, metadata-only species/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
