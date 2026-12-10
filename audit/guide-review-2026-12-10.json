@@ -1,0 +1,64 @@
+{
+  "reviewed": "2026-12-10",
+  "baseline": "958c563af187c232007c5cce14b8652c39428ade",
+  "updatedGuides": [
+    "Spino",
+    "Carbonemys"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "sources": {
+    "Spino": [
+      "https://ark.wiki.gg/wiki/Spino",
+      "https://ark.wiki.gg/wiki/Exceptional_Kibble"
+    ],
+    "Carbonemys": [
+      "https://ark.wiki.gg/wiki/Carbonemys",
+      "https://ark.wiki.gg/wiki/Regular_Kibble"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species, kibble, Biomes and Spawn entries reviewed on 2026-12-10; direct full-page species and Spawn entries access unavailable.",
+    "asa": "Regular ASA official PvE base-species knockout route; distinct Aberrant, X/R, mission, event, mobile and mod instructions excluded. Shared legacy food tables used only for qualitative food identities, not numerical values.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container checks and firsthand official PvE testing remain pending. Legacy quantities, timings and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "officialReview": {
+    "checked": "2026-12-10",
+    "source": "https://survivetheark.com/",
+    "finding": "Latest displayed Crunch 535 still previews December 10 Dragontopia and future Allosaurus TLC. At this review, no launch confirmation, additional live official-map creature or implemented TLC mechanics established. Calendar date alone is not release evidence."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Spino",
+      "Carbonemys"
+    ],
+    "addedAberration": [],
+    "evidence": "River biome lists both species; Beach biome lists Carbonemys. Spawn entries freshly corroborates Aberrant Spino in TwitchFertileWater. Existing green/blue Spino note retained; the blue scope was not independently refreshed today. Carbonemys Aberration region remains pending because indexed queries did not expose a reliable container association. No red/Element or surface distribution inferred."
+  },
+  "coverage": {
+    "catalogue": 203,
+    "writtenGuides": 203,
+    "creatureInfoRecords": 197,
+    "generalHabitatAvailabilityEntries": 203,
+    "generalHabitatMissingEntries": 0,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include partially verified guides and availability-only notes; not complete research."
+  },
+  "pendingResearch": [
+    "Dragontopia actual release and official-map eligibility; preview date is insufficient",
+    "Carbonemys Aberration regions and fresh Spino blue-region corroboration",
+    "Current official PvE trap layouts, complete map/container coverage and variant taming",
+    "Numerical formulas, full source/revision/contributor and firsthand comparisons"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No new special procedure or unverified player suggestion promoted; routine knockout routes retained.",
+  "validation": {
+    "syntax": "All materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-10.cjs checks both knockout/food/preparation/habitat replies, existing variant note separation, head targeting, torpor caution, counts/source/rate/calculator checks; baseline comparison protects unrelated records and detailed behavior."
+  },
+  "preserved": "Original art/UI/bubbles, detailed records, anonymous suggestions including Concavenator Tek Rifle, metadata-only species/food/video URLs and general About notices, beta/noindex/relative assets/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}

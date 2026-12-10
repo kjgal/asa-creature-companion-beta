@@ -2143,3 +2143,6 @@ for(const c of creatureCatalogue)if(["Beelzebufo","Kaprosuchus"].includes(c.name
 
 // December 9, 2026: reviewed regular wetland guides.
 for(const c of creatureCatalogue)if(["Sarco","Baryonyx"].includes(c.name))c.guideReviewed="2026-12-09";
+
+// December 10, 2026: regular knockout guide review dates.
+for(const c of creatureCatalogue)if(["Spino","Carbonemys"].includes(c.name))c.guideReviewed="2026-12-10";
