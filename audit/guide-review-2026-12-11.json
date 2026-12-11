@@ -1,0 +1,143 @@
+{
+  "reviewed": "2026-12-11",
+  "baseline": "4d1f42a7b67da8c54c976df59b6fdb648554f7e6",
+  "researchCandidates": [
+    "Pyraxus",
+    "Nanuqo",
+    "Khoron",
+    "Qilin",
+    "Silvanor",
+    "Vitryon",
+    "Xeranox",
+    "Zuffin",
+    "Drathorak",
+    "Lumina"
+  ],
+  "catalogueAdditions": [
+    "Pyraxus",
+    "Nanuqo",
+    "Khoron",
+    "Qilin",
+    "Silvanor",
+    "Vitryon",
+    "Xeranox",
+    "Zuffin",
+    "Drathorak"
+  ],
+  "addedGuides": [
+    "Drathorak"
+  ],
+  "addedGuideQualification": "Partial acquisition overview, not a complete taming guide.",
+  "updatedGuides": [
+    "Lumina"
+  ],
+  "availabilityOnlyGuideUpdates": [
+    "Umbra",
+    "Gargantar"
+  ],
+  "remainingWithoutWrittenGuide": [
+    "Pyraxus",
+    "Nanuqo",
+    "Khoron",
+    "Qilin",
+    "Silvanor",
+    "Vitryon",
+    "Xeranox",
+    "Zuffin"
+  ],
+  "sources": {
+    "Pyraxus": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Pyraxus"
+    ],
+    "Nanuqo": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Nanuqo"
+    ],
+    "Khoron": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "Qilin": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Qilin"
+    ],
+    "Silvanor": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Silvanor"
+    ],
+    "Vitryon": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Vitryon"
+    ],
+    "Xeranox": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Xeranox"
+    ],
+    "Zuffin": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Zuffin"
+    ],
+    "Drathorak": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Drathorak"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-11",
+    "access": "Official release passages and individually indexed wiki species stubs reviewed; direct full-page access unavailable. Drathorak species page could not be retrieved or independently indexed; official release and wiki Dragontopia listing used.",
+    "asa": "Official ASA Dragontopia release establishes availability. Stale wiki unreleased labels do not override the live release; no other-map or Aberration presence inferred.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exact official PvE mechanics and firsthand testing remain pending. No numerical requirements or competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-11",
+    "sources": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://survivetheark.com/"
+    ],
+    "finding": "Dragontopia is live. Nine listed creatures added; current Lumina, Umbra and Gargantar wild spawns are exclusive to Dragontopia. No new implemented TLC method established by this release."
+  },
+  "habitats": {
+    "addedAvailabilityOnly": [
+      "Pyraxus",
+      "Nanuqo",
+      "Khoron",
+      "Qilin",
+      "Silvanor",
+      "Vitryon",
+      "Xeranox",
+      "Zuffin",
+      "Drathorak"
+    ],
+    "updatedGeneral": [
+      "Lumina",
+      "Umbra",
+      "Gargantar"
+    ],
+    "addedAberration": [],
+    "limits": "Biomes and Spawn entries did not establish specific new-species terrain/container associations. Direct pages unavailable; no snow/volcano flavor description promoted to verified spawn habitat. Existing 44 Aberration notes unchanged; old Gargantar encounter reports retained as historical."
+  },
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 204,
+    "missingWrittenGuides": 8,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes availability-only habitat notes and partial/partly verified guides; catalogue size does not mean completed research."
+  },
+  "pendingResearch": [
+    "Eight new creatures lack written taming guides: Pyraxus, Nanuqo, Khoron, Qilin, Silvanor, Vitryon, Xeranox, Zuffin",
+    "Drathorak boss prerequisites, claiming/reward process, food and persistence",
+    "Lumina precise controls, feeding cycle and retry progress retention",
+    "New creature artwork and specific biomes/containers",
+    "Full source/revision/contributor comparison, firsthand official PvE checks and independently verified numerical formulas"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "Unconfirmed gameplay details recorded for later confirmation; no interactive question required for publication.",
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-11.cjs covers all nine new catalogue entries, pending-method/food replies, artwork placeholders, acquisition handling, Lumina breath/dive wording, current availability and source visibility. Baseline comparisons preserve unrelated data and original detailed records."
+  },
+  "preserved": "Existing art/UI/bubbles, anonymous Concavenator suggestion, metadata-only video/species links, general About notices, beta/noindex/icons/manifest/relative paths and rate workflow/manual fallback. Archived Site untouched."
+}
