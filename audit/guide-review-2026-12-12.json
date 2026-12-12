@@ -1,0 +1,103 @@
+{
+  "reviewed": "2026-12-12",
+  "baseline": "56a58d9f3c352537119e13dd59cc7755b777456d",
+  "researchCandidates": [
+    "Pyraxus",
+    "Nanuqo",
+    "Qilin",
+    "Zuffin",
+    "Silvanor",
+    "Vitryon",
+    "Khoron",
+    "Xeranox",
+    "Otter",
+    "Castoroides"
+  ],
+  "updatedGuides": [
+    "Otter",
+    "Castoroides"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Pyraxus",
+    "Nanuqo",
+    "Qilin",
+    "Zuffin",
+    "Silvanor",
+    "Vitryon",
+    "Khoron",
+    "Xeranox"
+  ],
+  "provenance": {
+    "access": "Individual indexed species, Biomes and Spawn entries reviewed on 2026-12-12; direct full-page access unavailable.",
+    "asa": "Regular ASA official PvE base species; separate Aberrant, X/R, mobile, mission, event and mod routes excluded. Food identities corroborated qualitatively; legacy numerical tables not adopted.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive ASA container coverage and firsthand official PvE testing remain pending. Shared legacy quantities, durations, dosing and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported."
+  },
+  "sources": {
+    "Otter": [
+      "https://ark.wiki.gg/wiki/Otter",
+      "https://ark.wiki.gg/wiki/Dead_Fish"
+    ],
+    "Castoroides": [
+      "https://ark.wiki.gg/wiki/Castoroides"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ]
+  },
+  "pendingCandidateSources": {
+    "Pyraxus": "https://ark.wiki.gg/wiki/Pyraxus",
+    "Nanuqo": "https://ark.wiki.gg/wiki/Nanuqo",
+    "Qilin": "https://ark.wiki.gg/wiki/Qilin",
+    "Zuffin": "https://ark.wiki.gg/wiki/Zuffin",
+    "Silvanor": "https://ark.wiki.gg/wiki/Silvanor",
+    "Vitryon": "https://ark.wiki.gg/wiki/Vitryon",
+    "Khoron": "https://ark.wiki.gg/wiki/Khoron",
+    "Xeranox": "https://ark.wiki.gg/wiki/Xeranox"
+  },
+  "officialReview": {
+    "checked": "2026-12-12",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "finding": "Latest official home content remains the Dragontopia launch. No further creature addition or implemented TLC route established. Previous exclusive wild-spawn corrections retained."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Otter",
+      "Castoroides",
+      "Nanuqo",
+      "Pyraxus",
+      "Vitryon"
+    ],
+    "addedAberration": [],
+    "evidence": "Biomes lists both regular freshwater species in Extinction Sanctuary and Castoroides in river biomes. Official species descriptions directly associate Nanuqo with Scarlet Frostlands snowfields, Pyraxus with volcanic calderas and Vitryon with storm-exposed ruins. No exact containers or coordinates inferred.",
+    "limits": "Spawn entries and direct full-page access unavailable. Existing Aberrant Otter green/Fertile note and all other Aberration notes retained without claiming fresh region revalidation."
+  },
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 204,
+    "missingWrittenGuides": 8,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only replies; not complete verification."
+  },
+  "pendingResearch": [
+    "Eight new creature methods/food/special steps remain unsupported by incomplete or stale indexed stubs",
+    "Detailed Dragontopia spawn containers and new artwork",
+    "Full source/revision/contributor comparison and firsthand gameplay testing",
+    "Independently verified numerical formulas"
+  ],
+  "ownerQuestions": [],
+  "ownerQuestionNote": "No unverified special procedure promoted; unknown new-creature routes remain pending.",
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-12.cjs checks passive/knockout distinctions, corpse hand-in, Taming List tip, food and preparation replies, five general habitats, variant separation and all existing release/source/rate checks."
+  },
+  "preserved": "Existing artwork/UI/bubbles, historical detailed encounters, anonymous suggestions, metadata-only creature/food/video URLs, general About references, beta/noindex/relative paths/icons/manifest and rate refresh/manual fallback. Archived Site untouched."
+}
