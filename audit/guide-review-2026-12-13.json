@@ -89,5 +89,10 @@
     "syntax": "Materialized site JavaScript checked with node --check.",
     "interaction": "tests/guide-review-2026-12-13.cjs checks new special versus acquisition handling, food/preparation/habitat replies, no numerical guarantees, pending-guide coverage, source exclusion, artwork and rate/calculator protections; baseline comparison preserves unrelated data."
   },
-  "preserved": "Original artwork/UI/bubbles and detailed encounters; anonymous Concavenator suggestion; metadata-only creature/food/video URLs; general About notices; beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+  "preserved": "Original artwork/UI/bubbles and detailed encounters; anonymous Concavenator suggestion; metadata-only creature/food/video URLs; general About notices; beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched.",
+  "publication": {
+    "sourceRevision": "2fef7e31a7a8e0148658c5540583d81a184d9b0d",
+    "attemptedRun": "https://github.com/kjgal/asa-creature-companion-beta/actions/runs/49119537805",
+    "result": "Failed at Pages artifact metadata lookup after successful upload; no github-pages artifact found by deploy step. Source readback and syntax/interaction checks passed. A fresh run is triggered by saving this audit record; live publication must be checked separately."
+  }
 }
