@@ -1,0 +1,93 @@
+{
+  "reviewed": "2026-12-13",
+  "baseline": "64c8d53f20f1a4e83d033170a5a531ca17eee070",
+  "researchCandidates": [
+    "Drathorak",
+    "Zuffin",
+    "Qilin",
+    "Pyraxus",
+    "Nanuqo",
+    "Silvanor",
+    "Vitryon",
+    "Khoron",
+    "Xeranox"
+  ],
+  "addedGuides": [
+    "Zuffin"
+  ],
+  "updatedGuides": [
+    "Drathorak"
+  ],
+  "catalogueAdditions": [],
+  "sources": {
+    "Zuffin": [
+      "https://ark.wiki.gg/wiki/Zuffin",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "Drathorak": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Drathorak",
+      "https://ark.wiki.gg/wiki/Drathorak_(Beta)",
+      "https://ark.wiki.gg/wiki/Drathorak_(Alpha)"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "Zuffin": {
+      "checked": "2026-12-13",
+      "access": "Individual indexed Zuffin species taming passages and official ASA release reviewed; direct full page unavailable.",
+      "asa": "Regular ASA Dragontopia Zuffin. Classified special because the conscious lure leads to flight, memory and attack trials; the wiki infobox labels it passive.",
+      "comparisonLimitations": "Direct full-page/revision/contributor and text-similarity comparisons and firsthand official PvE checks remain incomplete. Indexed species content can change. Numerical quantities, timings and effectiveness are withheld. No competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+    },
+    "Drathorak": {
+      "checked": "2026-12-13",
+      "access": "Official release prerequisite text plus indexed Drathorak Beta/Alpha species passages reviewed; canonical full-page fetch unavailable.",
+      "asa": "Acquired tame distinguished from the boss encounter and difficulty variants.",
+      "conflicts": "Indexed Beta and Alpha pages disagree on reward probabilities. No percentage, guaranteed award, level requirement or single-player rate is adopted.",
+      "comparisonLimitations": "Direct full-page/revision/contributor and text-similarity comparisons and firsthand official PvE checks remain incomplete. Indexed species content can change. Numerical quantities, timings and effectiveness are withheld. No competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+    }
+  },
+  "officialReview": {
+    "checked": "2026-12-13",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "finding": "Official home still presents the Dragontopia release. Its Watchtower/Dragon Altar prerequisites support the arena preparation update. No additional live creature or implemented TLC method established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Drathorak"
+    ],
+    "addedAberration": [],
+    "evidence": "Species passages identify the dedicated arena; official release gives Watchtower progression and the Elemental Sanctum altar. Biomes/Spawn indexed searches did not establish new species-specific wild containers. Zuffin remains availability-only; no fabricated biome or Aberration region added."
+  },
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 205,
+    "missingWrittenGuides": 7,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Written guides include partial overviews and unverified details; habitat coverage includes availability-only notes. Not complete verification."
+  },
+  "pendingResearch": [
+    "Seven written guides remain missing: Pyraxus, Nanuqo, Khoron, Qilin, Silvanor, Vitryon, Xeranox",
+    "Qilin remains an indexed stub; other queried new species did not expose dependable route instructions",
+    "Drathorak conflicting reward odds, exact tribute, claiming and persistence",
+    "Zuffin exact platform controls and failure/reset behavior",
+    "New artwork, exact habitat containers, source/revision/contributor comparison and independently verified numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Zuffin: task-failure retry behavior and the platform inputs shown in its HUD",
+    "Drathorak: how a successful reward appears and whether any extra claiming interaction is needed"
+  ],
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-13.cjs checks new special versus acquisition handling, food/preparation/habitat replies, no numerical guarantees, pending-guide coverage, source exclusion, artwork and rate/calculator protections; baseline comparison preserves unrelated data."
+  },
+  "preserved": "Original artwork/UI/bubbles and detailed encounters; anonymous Concavenator suggestion; metadata-only creature/food/video URLs; general About notices; beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+}

@@ -2153,3 +2153,6 @@ for(const c of creatureCatalogue)if(["Lumina","Umbra","Gargantar"].includes(c.na
 
 // December 12, 2026: freshwater route review dates.
 for(const c of creatureCatalogue)if(["Otter","Castoroides"].includes(c.name))c.guideReviewed="2026-12-12";
+
+// December 13, 2026: verified route classifications; artwork remains pending.
+for(const c of creatureCatalogue){if(c.name==="Zuffin"){c.acquisition="Special tame";c.guideReviewed="2026-12-13";c.guideStatus="Source-supported challenge route; controls and failure behavior pending";}if(c.name==="Drathorak"){c.guideReviewed="2026-12-13";c.guideStatus="Boss-reward route; odds and claiming pending";}}
