@@ -1,0 +1,95 @@
+{
+  "reviewed": "2026-12-14",
+  "baseline": "a8aea48afa1d7133c94dc095408fa0a20547a96a",
+  "researchCandidates": [
+    "Qilin",
+    "Khoron",
+    "Xeranox",
+    "Pyraxus",
+    "Nanuqo",
+    "Silvanor",
+    "Vitryon",
+    "Drathorak"
+  ],
+  "addedGuides": [
+    "Qilin",
+    "Nanuqo",
+    "Silvanor",
+    "Vitryon"
+  ],
+  "updatedGuides": [
+    "Drathorak"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Pyraxus",
+    "Khoron",
+    "Xeranox"
+  ],
+  "sources": {
+    "Qilin": [
+      "https://ark.wiki.gg/wiki/Qilin",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v10119-updated-12122026/"
+    ],
+    "Nanuqo": [
+      "https://ark.wiki.gg/wiki/Nanuqo",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "Silvanor": [
+      "https://ark.wiki.gg/wiki/Silvanor",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "Vitryon": [
+      "https://ark.wiki.gg/wiki/Vitryon",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed wiki species passages; direct full-page fetches unavailable.",
+    "comparisonLimitations": "Direct full-page/revision/contributor and text-similarity comparisons and firsthand official PvE checks remain incomplete. Only qualitative indexed species instructions adopted; offering recipes, exact controls, failure/reset rules and numerical requirements remain pending. No competitor text, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-14",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v10119-updated-12122026/"
+    ],
+    "finding": "December 12 server notes improve Qilin taming and change Drathorak reward rules. No new creature addition or newly implemented TLC route established. Numerical rewards not promoted."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Nanuqo",
+      "Silvanor"
+    ],
+    "addedAberration": [],
+    "evidence": "Nanuqo species behavior identifies Scarlet Frostlands snowfields. Silvanor taming text identifies roaming Elder Tree/canopy encounters. Exact containers remain pending; all existing Aberration notes retained."
+  },
+  "pendingResearch": [
+    "Pyraxus indexed article remains a stale empty taming stub",
+    "Khoron head-specific route is ambiguous, particularly the poison-stage objective and transition; no complete guide inferred",
+    "Xeranox indexed result establishes release/infobox but not a dependable route",
+    "Offering recipes/eligibility, controls and trial failures for the four added basic guides",
+    "New artwork, precise spawn coverage, full source/revision/contributor comparison and numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Qilin: current landing minigame controls after the server improvement",
+    "Nanuqo: offering eligibility and recovery after a failed frost task",
+    "Silvanor: roaming versus nest prerequisites and offering source",
+    "Vitryon: exact crystal-task sequence"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 209,
+    "missingWrittenGuides": 3,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Written guides include basic/partial methods. Availability-only habitats and unresolved details mean research is not complete."
+  },
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-14.cjs checks all four trial routes, pending recipes/inputs, source/food/preparation replies, current habitats, method classification, missing-guide count and preserved rate/art/source behavior."
+  },
+  "preserved": "Existing art/UI/bubbles, historical encounters, anonymous Concavenator suggestion, metadata-only creature/food/video URLs, general About credits, beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+}

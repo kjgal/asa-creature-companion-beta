@@ -2156,3 +2156,6 @@ for(const c of creatureCatalogue)if(["Otter","Castoroides"].includes(c.name))c.g
 
 // December 13, 2026: verified route classifications; artwork remains pending.
 for(const c of creatureCatalogue){if(c.name==="Zuffin"){c.acquisition="Special tame";c.guideReviewed="2026-12-13";c.guideStatus="Source-supported challenge route; controls and failure behavior pending";}if(c.name==="Drathorak"){c.guideReviewed="2026-12-13";c.guideStatus="Boss-reward route; odds and claiming pending";}}
+
+// December 14, 2026: documented trial routes; artwork stays pending.
+for(const c of creatureCatalogue){if(["Qilin","Nanuqo","Silvanor","Vitryon"].includes(c.name)){c.acquisition="Special tame";c.guideReviewed="2026-12-14";c.guideStatus="Basic trial route; offering details and controls pending";}if(c.name==="Drathorak")c.guideReviewed="2026-12-14";}
