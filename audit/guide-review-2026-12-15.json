@@ -1,0 +1,81 @@
+{
+  "reviewed": "2026-12-15",
+  "baseline": "516bfa22f3e1a2896cad2bd626136b1363e167e3",
+  "researchCandidates": [
+    "Pyraxus",
+    "Xeranox",
+    "Khoron"
+  ],
+  "addedGuides": [
+    "Pyraxus",
+    "Xeranox"
+  ],
+  "updatedGuides": [],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Pyraxus": [
+      "https://ark.wiki.gg/wiki/Pyraxus",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "Xeranox": [
+      "https://ark.wiki.gg/wiki/Xeranox",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ]
+  },
+  "provenance": {
+    "access": "Individual indexed species passages reviewed on 2026-12-15; canonical full-page fetch unavailable.",
+    "comparisonLimitations": "Direct full-page/revision/contributor and text-similarity comparisons and firsthand official PvE testing remain incomplete. Recipes, quantities, timers, effectiveness and failure/reset details require further checks. No competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-15",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v10119-updated-12122026/"
+    ],
+    "finding": "Official home remains the Dragontopia release; current indexed server notes retain December 12 changes. No additional live creature or newly implemented TLC route established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Pyraxus",
+      "Khoron"
+    ],
+    "addedAberration": [],
+    "sources": [
+      "https://ark.wiki.gg/wiki/Pyraxus",
+      "https://ark.wiki.gg/wiki/Khoron",
+      "https://ark.wiki.gg/wiki/Dragontopia",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "evidence": "Species behavior supports regular Pyraxus volcanic calderas and Khoron Elemental Sanctum. Map descriptions supply general island context. No exact local container or additional-map distribution inferred."
+  },
+  "pendingResearch": [
+    "Khoron head transition and poison-stage objective remain too ambiguous for a complete guide",
+    "Pyraxus offering eligibility/recipe quantities and trial-failure behavior",
+    "Xeranox sacrifice scaling, exact controls and progress retained after an expired hunt",
+    "New artwork, full source/revision/contributor comparison, precise spawn coverage and numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains usable after each knockout, and the exact poison-stage HUD objective",
+    "Pyraxus: offering interaction prerequisites and progress after a failed trial",
+    "Xeranox: whether an expired hunt resets the initial sacrifice bar or only the hunt"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Basic/partial guides and availability-only habitat replies remain; full verification is incomplete."
+  },
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-15.cjs checks both new special routes, sacrifice/offering distinctions, pending quantities, preparation/habitat replies, Khoron pending guide, source exclusion, artwork and rate/calculator protections; baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original art/UI/bubbles and detailed encounters; anonymous Concavenator recommendation; metadata-only creature/food/video links; general About notices; beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+}

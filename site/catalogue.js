@@ -2159,3 +2159,6 @@ for(const c of creatureCatalogue){if(c.name==="Zuffin"){c.acquisition="Special t
 
 // December 14, 2026: documented trial routes; artwork stays pending.
 for(const c of creatureCatalogue){if(["Qilin","Nanuqo","Silvanor","Vitryon"].includes(c.name)){c.acquisition="Special tame";c.guideReviewed="2026-12-14";c.guideStatus="Basic trial route; offering details and controls pending";}if(c.name==="Drathorak")c.guideReviewed="2026-12-14";}
+
+// December 15, 2026: offering and sacrifice-based challenge guides; artwork remains pending.
+for(const c of creatureCatalogue)if(["Pyraxus","Xeranox"].includes(c.name)){c.acquisition="Special tame";c.guideReviewed="2026-12-15";c.guideStatus="Basic trial route; eligibility and failure details pending";}
