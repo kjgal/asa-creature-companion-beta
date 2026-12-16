@@ -2162,3 +2162,6 @@ for(const c of creatureCatalogue){if(["Qilin","Nanuqo","Silvanor","Vitryon"].inc
 
 // December 15, 2026: offering and sacrifice-based challenge guides; artwork remains pending.
 for(const c of creatureCatalogue)if(["Pyraxus","Xeranox"].includes(c.name)){c.acquisition="Special tame";c.guideReviewed="2026-12-15";c.guideStatus="Basic trial route; eligibility and failure details pending";}
+
+// December 16, 2026: patch-tip review dates, distinct from full route review.
+for(const c of creatureCatalogue)if(["Xeranox","Vitryon","Qilin","Nanuqo","Silvanor","Pyraxus"].includes(c.name))c.patchReviewed="2026-12-16";

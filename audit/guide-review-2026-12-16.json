@@ -1,0 +1,87 @@
+{
+  "reviewed": "2026-12-16",
+  "baseline": "14dae70702df5db600c3382a504bf90e8ca15297",
+  "researchCandidates": [
+    "Khoron",
+    "Xeranox",
+    "Vitryon",
+    "Qilin",
+    "Nanuqo",
+    "Silvanor",
+    "Pyraxus"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Xeranox",
+    "Vitryon",
+    "Qilin",
+    "Nanuqo",
+    "Silvanor",
+    "Pyraxus"
+  ],
+  "updateScope": "Patch-related qualitative tips only; original full-guide checked dates retained.",
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "official": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/",
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "species": {
+      "Khoron": "https://ark.wiki.gg/wiki/Khoron",
+      "Xeranox": "https://ark.wiki.gg/wiki/Xeranox",
+      "Vitryon": "https://ark.wiki.gg/wiki/Vitryon",
+      "Qilin": "https://ark.wiki.gg/wiki/Qilin",
+      "Nanuqo": "https://ark.wiki.gg/wiki/Nanuqo",
+      "Silvanor": "https://ark.wiki.gg/wiki/Silvanor",
+      "Pyraxus": "https://ark.wiki.gg/wiki/Pyraxus"
+    },
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Dragontopia"
+    ]
+  },
+  "provenance": {
+    "access": "Fresh official indexed December 15 server notes and indexed Khoron/Xeranox/map passages reviewed; direct species/Biomes/Spawn entries pages unavailable.",
+    "comparisonLimitations": "Full source/revision/contributor and text-similarity comparisons and firsthand official PvE testing remain incomplete. Direct wiki pages were unavailable. No numerical formulas, competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-16",
+    "source": "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/",
+    "finding": "December 15 server changes simplify elemental offerings, extend selected trial phases, change kill-based progress, remove Stone Army hunt targets and increase Qilin walking requirements. Qualitative effects only; no new creature addition or implemented TLC route established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Xeranox"
+    ],
+    "addedAberration": [],
+    "qualification": "Elemental Sanctum association recorded without asserting exact wild terrain or container distribution. All 44 Aberration notes retained."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and poison-stage objective remain ambiguous despite official confirmation of its petrify-and-kill phase",
+    "Qualifying-target size formulas, exact mission/distance requirements, controls and failures",
+    "New artwork, complete spawn coverage and full source/revision/contributor comparison"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: head transitions and exact poison-stage HUD objective",
+    "Qilin: which ground-travel prompt accompanies the revised walking requirement"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include basic/partial methods and availability-only notes; not completed research."
+  },
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-16.cjs checks six patch-tip replies, retained method/food/preparation review scope, pending Khoron, regional association/source visibility and existing rate/art protections; baseline comparisons preserve unrelated records."
+  },
+  "preserved": "Original art/UI/bubbles and detailed encounters, anonymous Concavenator suggestion, metadata-only creature/food/video URLs and general About credits, beta/noindex/relative paths/icons/manifest, rate workflow/manual fallback. Archived Site untouched."
+}
