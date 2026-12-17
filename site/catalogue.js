@@ -2165,3 +2165,6 @@ for(const c of creatureCatalogue)if(["Pyraxus","Xeranox"].includes(c.name)){c.ac
 
 // December 16, 2026: patch-tip review dates, distinct from full route review.
 for(const c of creatureCatalogue)if(["Xeranox","Vitryon","Qilin","Nanuqo","Silvanor","Pyraxus"].includes(c.name))c.patchReviewed="2026-12-16";
+
+// December 17, 2026: refreshed native passive charge-pet guides.
+for(const c of creatureCatalogue)if(["Glowtail","Featherlight"].includes(c.name))c.guideReviewed="2026-12-17";

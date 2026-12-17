@@ -1,0 +1,90 @@
+{
+  "reviewed": "2026-12-17",
+  "baseline": "c8ec318921d6cbef486397a7f730e67413379ac9",
+  "researchCandidates": [
+    "Khoron",
+    "Glowtail",
+    "Featherlight",
+    "Zuffin"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Glowtail",
+    "Featherlight"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Glowtail": [
+      "https://ark.wiki.gg/wiki/Glowtail",
+      "https://ark.wiki.gg/wiki/Plant_Species_Z_Seed",
+      "https://ark.wiki.gg/wiki/Ascerbic_Mushroom"
+    ],
+    "Featherlight": [
+      "https://ark.wiki.gg/wiki/Featherlight",
+      "https://ark.wiki.gg/wiki/Plant_Species_Z_Seed",
+      "https://ark.wiki.gg/wiki/Auric_Mushroom"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Old_Railway_Cave_(Aberration)",
+      "https://ark.wiki.gg/wiki/The_Lost_Roads_(Aberration)",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-17",
+    "access": "Individual indexed species and mushroom-food passages reviewed; direct species/Biomes/Spawn entries pages unavailable.",
+    "asa": "Regular ASA base species on official PvE; mobile, mod and distinct variants excluded. Native Aberration species are not labeled Aberrant variants.",
+    "comparisonLimitations": "Direct full article/revision/contributor and text-similarity comparisons, exhaustive ASA map/container coverage and firsthand official PvE checks remain pending. Legacy food quantities, timings, dosing and effectiveness formulas excluded. No competitor prose, datasets, artwork or calculator code imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-17",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/"
+    ],
+    "finding": "Current indexed server notes retain December 15 changes, including Zuffin distribution expanded across Dragontopia biomes. No additional creature or newly implemented TLC route established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Glowtail",
+      "Featherlight",
+      "Zuffin"
+    ],
+    "addedAberration": [],
+    "recheckedAberration": [
+      "Featherlight"
+    ],
+    "qualification": "Glowtail cave example and native Featherlight red/Element example are not all-region distributions. Existing green-associated Glowtail note retained; no fresh expanded region claim. Zuffin is broader distribution only; local containers pending."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and poison-stage objective remain ambiguous",
+    "Current official PvE Featherlight restraint tactics and complete variant/map coverage",
+    "Exact Zuffin habitats, new artwork and detailed spawn containers",
+    "Full source/revision/contributor comparison and independently verified numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head is used after each knockout and the exact poison-stage HUD objective"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include partial guides and availability-only habitat notes; not full verification."
+  },
+  "validation": {
+    "syntax": "Materialized site JavaScript checked with node --check.",
+    "interaction": "tests/guide-review-2026-12-17.cjs checks both passive routes, food/preparation replies, dry feeding, mushroom caution, three habitats, native/Aberrant separation and retained pending/rate/art/source behavior; baseline comparison preserves unrelated data."
+  },
+  "preserved": "Original art/UI/bubbles and historical detailed encounters, anonymous Concavenator recommendation, metadata-only creature/food/video links, general About credits, beta/noindex/relative assets/icons/manifest and rate workflow/manual fallback. Archived Site untouched."
+}
