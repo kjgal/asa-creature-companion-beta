@@ -1,0 +1,76 @@
+{
+  "reviewed": "2026-12-18",
+  "baseline": "f2145fbb04554f289fa0e02a20c4fd65e9f14659",
+  "researchCandidates": [
+    "Khoron",
+    "Magmasaur"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Magmasaur"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Magmasaur": [
+      "https://ark.wiki.gg/wiki/Magmasaur",
+      "https://ark.wiki.gg/wiki/Magmasaur_Egg",
+      "https://ark.wiki.gg/wiki/Sulfur",
+      "https://ark.wiki.gg/wiki/Ambergris",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-18",
+    "comparisonLimitations": "Official ASA patch corroborates Dragontopia egg nests; individually indexed species/egg/food passages retain legacy ASE framing. No new ASA food, incubation, breeding-site or numerical claims adopted. Direct full-page/revision/contributor, text-similarity and firsthand official PvE comparisons remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-18",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1025-updated-12152026/",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "finding": "Latest indexed server notes remain December 15. Dragontopia release roster already catalogued; no additional new creature or implemented TLC route established today. Qualitative Magmasaur nest change adopted; numerical values excluded."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Magmasaur"
+    ],
+    "addedAberration": [],
+    "qualification": "Volcanic highland/trench containers support typical terrain; exact nest locations pending. Legacy Genesis biome data not generalized to ASA maps."
+  },
+  "pendingResearch": [
+    "Khoron remaining-head transition and poison-stage objective",
+    "Full ASA food, incubation and breeding comparison for Magmasaur; current guide food review date retained",
+    "Exact Dragontopia nesting terrain, new-creature artwork, full source comparison and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears during the poison phase?",
+    "Magmasaur: which Dragontopia terrain has working egg nests, and is a safe collection route confirmed on official PvE?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat replies; not full verification."
+  },
+  "validation": {
+    "syntax": "node --check on materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-18.cjs checks retained routes, Magmasaur acquisition/food/preparation/habitat replies, exact pending behavior and source/rate visibility. Baseline comparison preserves unrelated data."
+  },
+  "preserved": "Original artwork/UI/bubbles and detailed encounters; anonymous Concavenator method; metadata-only individual links; general About credits; beta/noindex/relative assets/icons/manifest; rate workflow and manual fallback. Archived Site untouched."
+}

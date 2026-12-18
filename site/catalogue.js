@@ -2168,3 +2168,6 @@ for(const c of creatureCatalogue)if(["Xeranox","Vitryon","Qilin","Nanuqo","Silva
 
 // December 17, 2026: refreshed native passive charge-pet guides.
 for(const c of creatureCatalogue)if(["Glowtail","Featherlight"].includes(c.name))c.guideReviewed="2026-12-17";
+
+// December 18: qualitative official nesting update; complete guide review date retained.
+creatureCatalogue.find(c => c.name === 'Magmasaur').patchReviewed = '2026-12-18';
