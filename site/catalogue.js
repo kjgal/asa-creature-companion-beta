@@ -2171,3 +2171,6 @@ for(const c of creatureCatalogue)if(["Glowtail","Featherlight"].includes(c.name)
 
 // December 18: qualitative official nesting update; complete guide review date retained.
 creatureCatalogue.find(c => c.name === 'Magmasaur').patchReviewed = '2026-12-18';
+
+// December 19: official qualitative patch review, separate from full-route review.
+for(const name of ['Pyraxus','Reaper King']) creatureCatalogue.find(c=>c.name===name).patchReviewed='2026-12-19';

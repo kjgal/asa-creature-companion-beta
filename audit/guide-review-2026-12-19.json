@@ -1,0 +1,87 @@
+{
+  "reviewed": "2026-12-19",
+  "baseline": "4b14cf6c3c129e8f5d8d2d46ca7a109dc33399cd",
+  "researchCandidates": [
+    "Khoron",
+    "Pyraxus",
+    "Reaper King"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Pyraxus",
+    "Reaper King"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Pyraxus": [
+      "https://ark.wiki.gg/wiki/Pyraxus",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Dragontopia",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/"
+    ],
+    "ReaperKing": [
+      "https://ark.wiki.gg/wiki/Reaper",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "official": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://survivetheark.com/index.php?/forums/topic/774471-community-crunch-536-tis-the-season-for-loot/",
+      "https://survivetheark.com/"
+    ]
+  },
+  "provenance": {
+    "comparisonLimitations": "Qualitative official ASA patch review and individually indexed species/spawn passages only. Direct full-page/revision/contributor and text-similarity comparisons and firsthand official PvE checks remain pending. Food, full routes, controls, exact requirements, timings and numerical formulas not revalidated. No competitor content imported; no blanket rights clearance claimed.",
+    "classification": "Pyraxus retains special offering/trial classification; Reaper King remains offspring acquisition, not direct taming. Queen remains untameable. No base guide/food checked dates advanced."
+  },
+  "officialReview": {
+    "checked": "2026-12-19",
+    "announcementDate": "2026-12-18",
+    "finding": "Current official v103.5 server notes and Community Crunch establish elemental dragons healing at taming start, increased Pyraxus minigame requirements and Dragontopia-conceived Reaper pregnancies progressing there even with pregnancy freeze enabled. Adopted qualitative player-facing summaries without configuration jargon or numerical quantities. No further new creature or implemented TLC route established.",
+    "otherChangesNotAdopted": "Nanuqo combat freeze-duration values lack independent numerical checks. Reduced aggressive spawns on Electric Ruin Islands do not establish a particular species habitat."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Pyraxus",
+      "Reaper King"
+    ],
+    "addedAberration": [],
+    "recheckedAberration": [
+      "Reaper King"
+    ],
+    "qualification": "Pyraxus caldera terrain supported by species description; indexed dedicated container supports availability only. Reaper King note is pregnancy availability, not a local Queen habitat claim. Existing 44 Aberration notes retained."
+  },
+  "pendingResearch": [
+    "Khoron remaining-head transition and exact poison-stage objective still ambiguous in indexed species instructions",
+    "Pyraxus precise changed trial requirements, eligibility and failure recovery",
+    "Dragontopia Queen habitat, variant, pregnancy transfer rules and safe official PvE route",
+    "Full source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears for the poison phase?",
+    "Pyraxus: which displayed trial tasks changed after December 18, and what happens if the challenge fails?",
+    "Reaper King: which Queen variant and terrain are confirmed on Dragontopia, and does a pregnancy continue after a map transfer?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-19.cjs checks both changed methods, retained source-review dates, food/preparation replies, patch tips, general habitat availability and native/wild variant distinctions; baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator suggestion, metadata-only individual links and general About credits, rights findings, public beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback. Archived Site untouched."
+}
