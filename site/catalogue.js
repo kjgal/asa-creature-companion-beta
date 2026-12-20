@@ -2174,3 +2174,6 @@ creatureCatalogue.find(c => c.name === 'Magmasaur').patchReviewed = '2026-12-18'
 
 // December 19: official qualitative patch review, separate from full-route review.
 for(const name of ['Pyraxus','Reaper King']) creatureCatalogue.find(c=>c.name===name).patchReviewed='2026-12-19';
+
+// December 20: passive guide source review.
+for(const name of ['Bulbdog','Shinehorn'])creatureCatalogue.find(c=>c.name===name).guideReviewed='2026-12-20';

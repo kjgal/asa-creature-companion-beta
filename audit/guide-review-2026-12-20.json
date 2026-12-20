@@ -1,0 +1,85 @@
+{
+  "reviewed": "2026-12-20",
+  "baseline": "bcf0521cc00411105b14894fe68d8054e18c1905",
+  "researchCandidates": [
+    "Khoron",
+    "Bulbdog",
+    "Shinehorn"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Bulbdog",
+    "Shinehorn"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Bulbdog": [
+      "https://ark.wiki.gg/wiki/Bulbdog",
+      "https://ark.wiki.gg/wiki/Plant_Species_Z_Seed",
+      "https://ark.wiki.gg/wiki/Aquatic_Mushroom"
+    ],
+    "Shinehorn": [
+      "https://ark.wiki.gg/wiki/Shinehorn",
+      "https://ark.wiki.gg/wiki/Plant_Species_Z_Seed",
+      "https://ark.wiki.gg/wiki/Aggeravic_Mushroom"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Shinehorn",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "comparisonLimitations": "Individual indexed species, food, biome and spawn passages reviewed; direct full wiki pages unavailable. Full revision/contributor and text-similarity comparisons, exhaustive ASA map/variant coverage and firsthand official PvE controls remain pending. Legacy numerical tables excluded; no quantities, feeding intervals or effectiveness formulas adopted. No competitor content imported; no blanket rights clearance claimed.",
+    "classification": "Both base species remain passive; no knockout, special challenge or acquisition route inferred."
+  },
+  "officialReview": {
+    "checked": "2026-12-20",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-silent-night-not-on-the-ark-r2573/"
+    ],
+    "finding": "Current indexed official announcements retain December 18 balance changes already recorded. No further new creature or implemented TLC route established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Shinehorn"
+    ],
+    "addedAberration": [],
+    "recheckedAberration": [
+      "Bulbdog",
+      "Shinehorn"
+    ],
+    "qualification": "Native Bulbdog green/Fertile and native Shinehorn blue/Bioluminescent wording retained; no new regions inferred. ASA Valguero cave example supported by species and MiltonSpot spawn entry, not an all-cave footprint."
+  },
+  "pendingResearch": [
+    "Khoron remaining-head transitions and exact poison-stage objective",
+    "Shinehorn juvenile diet and official PvE restraint tactics",
+    "Full current ASA map/variant and source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Shinehorn: what food is confirmed for juveniles on current official PvE, and which restraint method preserves feeding prompts?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-20.cjs checks both refreshed routes, food/preparation replies, adult/taming distinction, general cave habitat, native green/blue notes and retained behavior. Baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator suggestion, metadata-only individual URLs, general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}
