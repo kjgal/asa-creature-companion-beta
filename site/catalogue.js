@@ -2177,3 +2177,6 @@ for(const name of ['Pyraxus','Reaper King']) creatureCatalogue.find(c=>c.name===
 
 // December 20: passive guide source review.
 for(const name of ['Bulbdog','Shinehorn'])creatureCatalogue.find(c=>c.name===name).guideReviewed='2026-12-20';
+
+// December 21: required taming food reviewed separately from full trial route.
+Object.assign(creatureCatalogue.find(c=>c.name==='Qilin'),{foodReviewed:'2026-12-21',patchReviewed:'2026-12-21',guideStatus:'Basic mounted trial route; exact controls and failure recovery pending'});

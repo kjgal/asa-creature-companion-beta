@@ -1,0 +1,82 @@
+{
+  "reviewed": "2026-12-21",
+  "baseline": "1a1e73aca58d6f1e94bad9651784d97f94190400",
+  "researchCandidates": [
+    "Khoron",
+    "Qilin"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Qilin"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Qilin": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://ark.wiki.gg/wiki/Qilin",
+      "https://ark.wiki.gg/wiki/Rockarrot"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Qilin",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-21",
+    "sources": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://ark.wiki.gg/wiki/Qilin",
+      "https://ark.wiki.gg/wiki/Rockarrot"
+    ],
+    "access": "Indexed official server notes and individual species passages; direct pages unavailable.",
+    "conflict": "Indexed wiki taming text still lists other crops, berries and Archelon Algae. Current official correction requiring Rockarrots takes precedence; alternatives removed from player-facing food advice.",
+    "comparisonLimitations": "Food correction only; full route checked date retained. Exact quantities, timers, controls, failure recovery, full-page/revision/contributor and text-similarity comparisons and firsthand official PvE checks remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-21",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "finding": "Current official notes include the previously missed Qilin Rockarrot requirement. Corrected the guide now; no further new creature or implemented TLC route established. No exact food quantities or rate formulas adopted."
+  },
+  "habitats": {
+    "updatedGeneral": [],
+    "addedAberration": [],
+    "recheckedPending": [
+      "Qilin"
+    ],
+    "qualification": "No current local Qilin container or typical terrain independently established. Existing general availability wording remains unchanged. Elder Tree Rockarrots are resource evidence only, not a Qilin spawn claim."
+  },
+  "pendingResearch": [
+    "Qilin typical terrain/local containers, exact trial controls and failure recovery",
+    "Khoron head transitions and exact poison-stage objective",
+    "Full source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Qilin: after the current Rockarrot requirement, what happens to progress when a trial fails?",
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Counts include partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-21.cjs checks required Rockarrot food/preparation, updated acquisition metadata, food conflict provenance, retained trial route, pending general habitat and source/rate visibility. Baseline comparison preserves unrelated data and all habitat strings."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters; anonymous Concavenator suggestion; metadata-only individual URLs and general About credits; rights findings; beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}
