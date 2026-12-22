@@ -1,0 +1,81 @@
+{
+  "reviewed": "2026-12-22",
+  "baseline": "9136d0abcb7904edf523bba283ad7b354be6d6d6",
+  "researchCandidates": [
+    "Khoron",
+    "Nanuqo",
+    "Silvanor",
+    "Vitryon"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Nanuqo",
+    "Silvanor",
+    "Vitryon"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "official": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "species": [
+      "https://ark.wiki.gg/wiki/Nanuqo",
+      "https://ark.wiki.gg/wiki/Silvanor",
+      "https://ark.wiki.gg/wiki/Vitryon",
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "habitats": [
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/",
+      "https://ark.wiki.gg/wiki/Vitryon",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-22",
+    "source": "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1035-updated-12182026/",
+    "access": "Indexed official December 18 notes and individual Nanuqo, Silvanor and Vitryon species passages; direct wiki pages unavailable.",
+    "comparisonLimitations": "Qualitative patch review only; original full-route and food review dates retained. Indexed species Watchtower costs and trial durations may lag official changes and were not adopted. Full-page/revision/contributor and text-similarity comparisons, firsthand official PvE inputs, failure/reset rules and independent numerical checks remain pending. No competitor content imported or blanket clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-22",
+    "finding": "Current indexed notes retain December 18 changes. Added previously omitted healing-at-taming-start tips for the remaining elemental guides and qualitative reduced Watchtower cost guidance. No further released creature or implemented TLC route established.",
+    "notAdopted": "Exact unlock costs, freeze durations, stat changes, offering counts and timers require independent numerical checks. Announced December 22 terrain work not treated as completed creature/habitat evidence."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Vitryon"
+    ],
+    "addedAberration": [],
+    "qualification": "Habitat example and preparation location are distinguished; no new region, exact footprint, other-map or Aberration presence inferred. Full source/revision/contributor and firsthand map/container comparison pending."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Nanuqo, Silvanor and Vitryon current offering requirements, eligibility and failed-trial recovery",
+    "Vitryon local wild spawn containers and complete regional coverage",
+    "Full source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Nanuqo, Silvanor and Vitryon: after the healing-at-start change, does a failed trial retain progress, and what does the offering prompt require?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-22.cjs checks all three changed trial tips, unchanged route/food dates, food/preparation replies, Vitryon habitat/preparation distinction, absent Aberration claims and retained behavior; baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator suggestion, metadata-only individual links and general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback. Archived Site untouched."
+}

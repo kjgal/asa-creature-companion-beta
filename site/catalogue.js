@@ -2180,3 +2180,6 @@ for(const name of ['Bulbdog','Shinehorn'])creatureCatalogue.find(c=>c.name===nam
 
 // December 21: required taming food reviewed separately from full trial route.
 Object.assign(creatureCatalogue.find(c=>c.name==='Qilin'),{foodReviewed:'2026-12-21',patchReviewed:'2026-12-21',guideStatus:'Basic mounted trial route; exact controls and failure recovery pending'});
+
+// December 22: qualitative elemental trial patch review.
+for(const name of ['Nanuqo','Silvanor','Vitryon'])creatureCatalogue.find(c=>c.name===name).patchReviewed='2026-12-22';

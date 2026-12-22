@@ -1,0 +1,89 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8'),app=read('site/app.js');
+const data=['catalogue','guides','creature-info','taming-data','taming-calculator'].map(n=>read('site/'+n+'.js')).join('\n');
+const routing=app.slice(app.indexOf('function creatureProfileReply'),app.indexOf("document.querySelectorAll('[data-question]')"));
+const art=app.split('\n').find(l=>l.startsWith('function creatureArt('));
+const method=app.split('\n').find(l=>l.startsWith('function methodLabel('));
+vm.runInNewContext(data+"\nlet reply,chatTarget,currentTab='plan',state={rate:1};function say(t){reply=t;}function planningEstimate(){return null;}\n"+routing+'\n'+method+'\n'+art+`
+
+const fresh=['Pyraxus','Nanuqo','Khoron','Qilin','Silvanor','Vitryon','Xeranox','Zuffin','Drathorak'];
+
+assert.deepEqual([creatureCatalogue.length,Object.keys(tamingGuides).length,Object.keys(creatureInfo).length,Object.keys(generalHabitats).length,Object.keys(aberrationHabitats).length],[212,211,206,212,44]);
+assert.equal(tamingGuides.Zuffin.method,'special');assert.equal(methodLabel('Zuffin'),'Special tame');assert.equal(tamingGuides.Drathorak.method,'acquisition');assert.equal(methodLabel('Drathorak'),'Acquisition');
+for(const name of ['Zuffin','Drathorak']){chatTarget=name;const g=tamingGuides[name];assert.equal(g.checked,name==='Drathorak'?'2026-12-14':'2026-12-13');ask('How do I tame it?');assert.ok(reply.includes(g.overview));assert.ok(reply.includes(g.steps[0]));assert.ok(reply.includes(g.tips));assert.ok(!/https:|References for|youtube/i.test(reply));ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);ask('Habitat?');assert.ok(reply.includes('Dragontopia'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!aberrationHabitats[name]);assert.ok(creatureArt(name).includes('Artwork pending'));}
+assert.ok(tamingGuides.Zuffin.steps.join(' ').includes('color-sequence'));assert.ok(tamingGuides.Zuffin.specialAction.includes('pending'));assert.ok(tamingGuides.Drathorak.preparation.includes('Watchtower'));assert.ok(tamingGuides.Drathorak.preparation.includes('Draconic Tek Sword'));assert.ok(generalHabitats.Drathorak.includes('arena'));assert.ok(!/[0-9]|%/.test(tamingGuides.Drathorak.steps.join(' ')));assert.ok(tamingGuides.Drathorak.specialAction.includes('withheld'));
+for(const name of ['Khoron']){assert.ok(!tamingGuides[name]);chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes('has not been added yet'));assert.equal(methodLabel(name),'Method not checked');}
+for(const name of ['Lumina','Umbra','Gargantar']){chatTarget=name;ask('Habitat?');assert.ok(reply.includes('exclusive'));assert.ok(!reply.includes('Scorched Earth'));assert.ok(creatureInfo[name].historicalEncounterHabitat);}
+assert.ok(creatureInfo.Gargantar.spawnNotes.points.length);assert.ok(JSON.stringify(tamingGuides.Concavenator).includes('Suggested method'));
+
+for(const name of ['Qilin','Nanuqo','Silvanor','Vitryon']){
+ const g=tamingGuides[name];assert.equal(g.method,'special');assert.equal(g.checked,'2026-12-14');assert.equal(methodLabel(name),'Special tame');chatTarget=name;
+ ask('How do I tame it?');assert.ok(reply.includes(g.overview));assert.ok(reply.includes(g.steps[0]));assert.ok(reply.includes(g.tips));assert.ok(!/https:|References for|youtube/i.test(reply));
+ ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);
+ ask('Habitat?');assert.ok(reply.includes('Dragontopia'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!aberrationHabitats[name]);assert.ok(creatureArt(name).includes('Artwork pending'));
+}
+assert.ok(tamingGuides.Qilin.food.includes('Rockarrot'));assert.ok(tamingGuides.Qilin.steps.join(' ').includes('aim marker'));
+for(const name of ['Nanuqo','Silvanor','Vitryon']){assert.ok(tamingGuides[name].food.includes('offering'));assert.ok(tamingGuides[name].food.includes('pending'));assert.ok(tamingGuides[name].steps.join(' ').includes('unconscious'));}
+assert.ok(generalHabitats.Nanuqo.includes('Scarlet Frostlands'));assert.ok(generalHabitats.Silvanor.includes('canopy'));
+assert.ok(tamingGuides.Drathorak.provenance.conflicts.includes('official server notes'));
+
+
+for(const name of ['Pyraxus','Xeranox']){const g=tamingGuides[name];assert.equal(g.method,'special');assert.equal(g.checked,'2026-12-15');assert.equal(methodLabel(name),'Special tame');chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.overview));assert.ok(reply.includes(g.steps[0]));assert.ok(reply.includes(g.tips));assert.ok(!/https:|References for|youtube/i.test(reply));ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);ask('Habitat?');assert.ok(reply.includes('Dragontopia'));assert.ok(!aberrationHabitats[name]);assert.ok(creatureArt(name).includes('Artwork pending'));}
+assert.ok(tamingGuides.Pyraxus.food.includes('Offering'));assert.ok(tamingGuides.Pyraxus.specialAction.includes('does not prescribe'));assert.ok(tamingGuides.Xeranox.food.includes('tamed creatures'));assert.ok(tamingGuides.Xeranox.steps.join(' ').includes('Drake Claw'));assert.ok(tamingGuides.Xeranox.specialAction.includes('pending'));
+chatTarget='Khoron';ask('Habitat?');assert.ok(reply.includes('Elemental Sanctum'));assert.ok(reply.includes('pending'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!tamingGuides.Khoron);
+
+
+for(const name of ['Xeranox','Vitryon','Qilin','Nanuqo','Silvanor','Pyraxus']){
+ const g=tamingGuides[name];assert.equal(g.patchReviewed,name==='Pyraxus'?'2026-12-19':name==='Qilin'?'2026-12-21':['Nanuqo','Silvanor','Vitryon'].includes(name)?'2026-12-22':'2026-12-16');assert.notEqual(g.checked,'2026-12-16');assert.equal(g.method,'special');chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.patchChange));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!/[0-9]/.test(g.patchChange));assert.equal(creatureCatalogue.find(c=>c.name===name).patchReviewed,name==='Pyraxus'?'2026-12-19':name==='Qilin'?'2026-12-21':['Nanuqo','Silvanor','Vitryon'].includes(name)?'2026-12-22':'2026-12-16');
+}
+assert.ok(tamingGuides.Xeranox.patchChange.includes('excludes Stone Army'));assert.ok(tamingGuides.Vitryon.patchChange.includes('target size'));assert.ok(tamingGuides.Qilin.patchChange.includes('walking'));
+chatTarget='Xeranox';ask('Habitat?');assert.ok(reply.includes('Elemental Sanctum'));assert.ok(reply.includes('pending'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!aberrationHabitats.Xeranox);
+
+
+for(const name of ['Glowtail','Featherlight']){const g=tamingGuides[name];assert.equal(g.method,'passive');assert.equal(g.checked,'2026-12-17');chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.overview));assert.ok(reply.includes(g.steps[0]));assert.ok(reply.includes(g.tips));assert.ok(!/https:|References for|youtube/i.test(reply));ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);ask('Habitat?');assert.ok(reply.startsWith(generalHabitats[name]));assert.ok(reply.includes(aberrationHabitats[name]));}
+assert.ok(tamingGuides.Glowtail.specialAction.includes('water'));assert.ok(tamingGuides.Glowtail.tips.includes('torpor'));assert.ok(tamingGuides.Featherlight.food.includes('Auric Mushroom'));
+chatTarget='Zuffin';ask('Habitat?');assert.ok(reply.includes('across Dragontopia'));assert.ok(reply.includes('pending'));assert.ok(!/https:|References for|youtube/i.test(reply));
+assert.ok(aberrationHabitats.Featherlight.includes('native'));assert.ok(aberrationHabitats.Featherlight.includes('red'));assert.ok(generalHabitats.Glowtail.includes('Old Railway Cave'));
+
+
+const mg=tamingGuides.Magmasaur;assert.equal(mg.method,'acquisition');assert.equal(mg.checked,'2026-10-15');assert.equal(mg.patchReviewed,'2026-12-18');assert.equal(methodLabel('Magmasaur'),'Acquisition');assert.equal(creatureCatalogue.find(c=>c.name==='Magmasaur').patchReviewed,'2026-12-18');
+chatTarget='Magmasaur';ask('How do I tame it?');assert.ok(reply.includes(mg.overview));assert.ok(reply.includes(mg.patchChange));assert.ok(reply.includes('Wild adults'));assert.ok(!/https:|References for|youtube/i.test(reply));
+ask('What food do I need?');assert.equal(reply,mg.food);ask('What should I bring?');assert.equal(reply,mg.preparation);
+ask('Habitat?');assert.ok(reply.startsWith(generalHabitats.Magmasaur));assert.ok(reply.includes('highlands and trenches'));assert.ok(reply.includes('does not guarantee a nest'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!aberrationHabitats.Magmasaur);
+assert.ok(!/[0-9]/.test(mg.patchChange));assert.ok(mg.patchProvenance.comparisonLimitations.includes('legacy ASE'));
+
+
+for(const name of ['Pyraxus','Reaper King']){
+ const g=tamingGuides[name];assert.equal(g.patchReviewed,'2026-12-19');assert.notEqual(g.checked,'2026-12-19');assert.equal(creatureCatalogue.find(c=>c.name===name).patchReviewed,'2026-12-19');
+ chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.patchChange));assert.ok(!/https:|References for|youtube/i.test(reply));ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);
+ ask('Habitat?');assert.ok(reply.startsWith(generalHabitats[name]));assert.ok(reply.includes('Dragontopia'));assert.ok(!/https:|References for|youtube/i.test(reply));
+ assert.ok(!/[0-9]/.test(g.patchChange));
+}
+assert.ok(tamingGuides.Pyraxus.patchChange.includes('heals to full'));assert.ok(tamingGuides.Pyraxus.patchChange.includes('requirements have increased'));assert.equal(tamingGuides.Pyraxus.method,'special');
+assert.equal(tamingGuides['Reaper King'].method,'acquisition');assert.equal(tamingGuides['Reaper Queen'].method,'not-tameable');assert.ok(tamingGuides['Reaper King'].patchChange.includes('conceived on Dragontopia'));assert.ok(generalHabitats['Reaper King'].includes('variant still need verification'));assert.ok(!aberrationHabitats.Pyraxus);
+
+
+for(const name of ['Bulbdog','Shinehorn']){
+ const g=tamingGuides[name];assert.equal(g.method,'passive');assert.equal(g.checked,'2026-12-20');assert.equal(creatureCatalogue.find(c=>c.name===name).guideReviewed,'2026-12-20');
+ chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.overview));assert.ok(reply.includes(g.steps[0]));assert.ok(reply.includes(g.tips));assert.ok(!/https:|References for|youtube/i.test(reply));
+ ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);ask('Habitat?');assert.ok(reply.startsWith(generalHabitats[name]));assert.ok(reply.includes(aberrationHabitats[name]));assert.ok(!/https:|References for|youtube/i.test(reply));
+ assert.ok(!/[0-9]/.test(g.overview+g.food+g.preparation+g.steps.join(' ')+g.specialAction+g.tips));
+}
+assert.ok(tamingGuides.Bulbdog.food.includes('Aquatic Mushroom'));assert.ok(tamingGuides.Bulbdog.tips.includes('meat'));assert.ok(tamingGuides.Shinehorn.food.includes('fully grown'));assert.ok(tamingGuides.Shinehorn.food.includes('Aggeravic Mushroom'));assert.ok(generalHabitats.Shinehorn.includes("Milton's Grotto"));assert.ok(generalHabitats.Shinehorn.includes('limited part'));assert.ok(aberrationHabitats.Bulbdog.includes('green'));assert.ok(aberrationHabitats.Shinehorn.includes('blue'));
+
+
+const q=tamingGuides.Qilin;assert.equal(q.checked,'2026-12-14');assert.equal(q.foodReviewed,'2026-12-21');assert.equal(q.method,'special');assert.ok(q.food.includes('Rockarrot is required'));assert.ok(!/berries|Algae|crops|preferred/.test(q.food));assert.ok(q.preparation.includes('Elder Tree'));assert.ok(q.preparation.includes('does not establish Qilin habitat'));assert.ok(q.foodProvenance.conflict.includes('takes precedence'));assert.ok(creatureInfo.Qilin.acquisition.includes(q.food));assert.ok(creatureCatalogue.find(c=>c.name==='Qilin').guideStatus.includes('mounted'));
+chatTarget='Qilin';ask('What food do I need?');assert.equal(reply,q.food);ask('What should I bring?');assert.equal(reply,q.preparation);ask('Habitat?');assert.ok(reply.startsWith(generalHabitats.Qilin));assert.ok(reply.includes('pending'));assert.ok(!reply.includes('Elder Tree'));assert.ok(!/https:|References for|youtube/i.test(reply));assert.ok(!aberrationHabitats.Qilin);
+
+
+for(const name of ['Nanuqo','Silvanor','Vitryon']){
+ const g=tamingGuides[name];assert.equal(g.checked,'2026-12-14');assert.equal(g.patchReviewed,'2026-12-22');assert.equal(g.method,'special');assert.ok(g.patchChange.includes('heals to full'));assert.ok(g.patchChange.includes('costs have also been reduced'));assert.ok(!/[0-9]/.test(g.patchChange));assert.equal(creatureCatalogue.find(c=>c.name===name).patchReviewed,'2026-12-22');
+ chatTarget=name;ask('How do I tame it?');assert.ok(reply.includes(g.patchChange));assert.ok(!/https:|References for|youtube/i.test(reply));ask('What food do I need?');assert.equal(reply,g.food);ask('What should I bring?');assert.equal(reply,g.preparation);assert.ok(!aberrationHabitats[name]);
+}
+chatTarget='Vitryon';ask('Habitat?');assert.ok(reply.startsWith(generalHabitats.Vitryon));assert.ok(reply.includes('Storm-exposed ruins'));assert.ok(reply.includes('do not establish a wild spawn'));assert.ok(reply.includes('pending'));assert.ok(!/https:|References for|youtube/i.test(reply));
+
+const food=Object.keys(tamingCalculationData.creatures.Rex.foods).find(k=>tamingCalculationData.creatures.Rex.foods[k].quantityReviewed!==false);assert.ok(TamingCalculator.estimate('Rex',150,1,food));
+`,{assert});
+const html=read('site/index.html');for(const asset of ['guides.js?v=guide-review-dec22','catalogue.js?v=guide-review-dec22','creature-info.js?v=habitat-review-dec22'])assert.ok(html.includes(asset));
+assert.match(html,/noindex/);assert.ok(!html.includes('<iframe'));assert.ok(!app.includes('/api/official-rate'));assert.ok(app.includes('official-rate.json?checked='));assert.ok(!app.includes('(scheduled check)'));assert.ok(!app.includes('References for '));
+console.log('December 22 elemental healing tips, Watchtower preparation, habitat distinction and retained behavior checks passed.');
