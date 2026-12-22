@@ -77,5 +77,11 @@
     "syntax": "node --check on all materialized site JavaScript.",
     "interaction": "tests/guide-review-2026-12-22.cjs checks all three changed trial tips, unchanged route/food dates, food/preparation replies, Vitryon habitat/preparation distinction, absent Aberration claims and retained behavior; baseline comparison preserves unrelated records."
   },
-  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator suggestion, metadata-only individual links and general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback. Archived Site untouched."
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator suggestion, metadata-only individual links and general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback. Archived Site untouched.",
+  "publication": {
+    "attemptedSourceRevision": "0ca8a31cec0d58f2ca0e85e30f8d52c693a8fac3",
+    "failedRun": 51078616717,
+    "failure": "Deploy step could not fetch github-pages artifact metadata after upload; no artifacts named github-pages found. Retrying through a fresh workflow run, with workflow source unchanged.",
+    "savedSourceReadback": "All eight changed files matched their committed content; syntax, interaction and preservation checks passed."
+  }
 }
