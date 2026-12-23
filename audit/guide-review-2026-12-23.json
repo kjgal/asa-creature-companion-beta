@@ -1,0 +1,82 @@
+{
+  "reviewed": "2026-12-23",
+  "baseline": "583d4c5bb7b9f3b970b0e5543ca15a02e67158b5",
+  "researchCandidates": [
+    "Khoron",
+    "Zuffin",
+    "Griffin"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Zuffin"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Zuffin": [
+      "https://ark.wiki.gg/wiki/Zuffin",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "Griffin": [
+      "https://ark.wiki.gg/wiki/Griffin",
+      "https://ark.wiki.gg/wiki/Astraeos",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-23",
+    "source": "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+    "access": "Indexed current official server notes and individual Zuffin species instructions; direct full pages unavailable.",
+    "conflict": "Indexed species instructions still describe a longer level-dependent sequence and no colorblind alternative. Current official capped sequence and named flashes/nest markers take precedence; numerical cap not adopted.",
+    "comparisonLimitations": "Qualitative accessibility/task change only; original full-route and food review date retained. Exact controls, failure recovery, food quantities, timings, effectiveness formulas and full-page/revision/contributor and text-similarity comparisons remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-23",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "finding": "Current official notes updated December 22 list Astraeos Griffin additions and the capped/named Zuffin sequence. Adopted qualitative summaries; no further new species or implemented TLC route established. Winter event rate changes left to existing official-rate refresh; no rate hardcoding.",
+    "notAdopted": "Exact sequence cap, Xeranox cooldown, shutdown intervals and other numerical balances require independent checks. Drathorak flag/trophy rewards do not alter acquisition classification."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Griffin"
+    ],
+    "addedAberration": [],
+    "qualification": "Named-region availability, not proof of every local habitat or spawn footprint. Existing rocky-terrain note retained without generalizing it to all named islands. Full map/container/revision/contributor comparison and firsthand official PvE verification pending.",
+    "conflict": "Indexed Griffin article still says no Astraeos spawns. Current official region additions take precedence. Wiki map changelog assigns an earlier patch number; this review does not assert an exact introduction version."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Zuffin current platform prompts and failed-task progress retention",
+    "Exact Griffin habitats and containers within the named Astraeos regions",
+    "Full source/revision/contributor comparison, new-creature artwork and independently checked numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Zuffin: do color names appear on both flashes and egg markers on the current client, and does a failed task preserve progress?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-23.cjs checks Zuffin named-color task tips, preserved route/food date and food/preparation replies, Griffin named-region habitat reply and pending local coverage, no new Aberration claims and retained behavior; baseline comparison preserves unrelated data."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters; anonymous Concavenator suggestion; metadata-only individual links; general About credits; rights findings; beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}

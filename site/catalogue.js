@@ -2183,3 +2183,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Qilin'),{foodReviewed:'2026-12
 
 // December 22: qualitative elemental trial patch review.
 for(const name of ['Nanuqo','Silvanor','Vitryon'])creatureCatalogue.find(c=>c.name===name).patchReviewed='2026-12-22';
+
+// December 23: separate task-prompt and map-availability reviews.
+creatureCatalogue.find(c=>c.name==='Zuffin').patchReviewed='2026-12-23';
+creatureCatalogue.find(c=>c.name==='Griffin').availabilityReviewed='2026-12-23';
