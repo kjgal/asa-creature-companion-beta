@@ -1,0 +1,92 @@
+{
+  "reviewed": "2026-12-24",
+  "baseline": "0e1a42b529a1c7bc9d9b437992266430157f6297",
+  "researchCandidates": [
+    "Khoron",
+    "Roll Rat",
+    "Karkinos"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Karkinos"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Karkinos": [
+      "https://ark.wiki.gg/wiki/Karkinos",
+      "https://ark.wiki.gg/wiki/Exceptional_Kibble",
+      "https://ark.wiki.gg/wiki/Spoiled_Meat"
+    ],
+    "RollRat": [
+      "https://ark.wiki.gg/wiki/Roll_Rat",
+      "https://ark.wiki.gg/wiki/Giant_Bee_Honey"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Karkinos",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/The_Overlook_(Aberration)"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-24",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Karkinos",
+      "https://ark.wiki.gg/wiki/Exceptional_Kibble",
+      "https://ark.wiki.gg/wiki/Spoiled_Meat"
+    ],
+    "access": "Individual indexed species and food passages; direct species full page unavailable.",
+    "asa": "Regular ASA base species only; Alpha, VR and mission variants excluded. Qualitative food choice and aquatic-threat caution reviewed separately from the retained siege-knockout route.",
+    "comparisonLimitations": "Legacy numerical food tables excluded. Full page/revision/contributor and text-similarity comparisons, exhaustive map/variant eligibility, firsthand official PvE techniques and independent quantities/timing/effectiveness formulas remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-24",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "finding": "Fresh announcement and patch searches did not establish an additional released creature or implemented TLC route beyond the recorded December updates. No stale release labels or legacy numerical tables promoted to verified current behavior."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Karkinos"
+    ],
+    "updatedAberration": [
+      "Karkinos"
+    ],
+    "addedAberration": [],
+    "qualification": "Native green/blue distinction retained; blue-zone river example refreshed without adding red/Element or surface claims. Spawn container names support typical water context but do not establish an exhaustive footprint. Full map/container/revision/contributor and firsthand official PvE comparison pending."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Roll Rat feeding-versus-foraging visual cue on current official PvE",
+    "Karkinos precise siege trap/cannon tactics and complete current map/container eligibility",
+    "Full source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Roll Rat: does a true feeding burrow reliably leave a visible hole while brief rooting does not on current official PvE?",
+    "Karkinos: which safe catapult positioning is confirmed on current official PvE without cannon splash or limb hits?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-24.cjs checks Karkinos food/preparation and retained siege route, aquatic caution, ASA Ragnarok/Astraeos habitat, native green/blue Overlook example, unchanged pending Roll Rat/Khoron behavior and no rendered source links; baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator and Roll Rat suggestions, metadata-only individual URLs and general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback. Archived Site untouched."
+}

@@ -2187,3 +2187,6 @@ for(const name of ['Nanuqo','Silvanor','Vitryon'])creatureCatalogue.find(c=>c.na
 // December 23: separate task-prompt and map-availability reviews.
 creatureCatalogue.find(c=>c.name==='Zuffin').patchReviewed='2026-12-23';
 creatureCatalogue.find(c=>c.name==='Griffin').availabilityReviewed='2026-12-23';
+
+// December 24: food and habitat reviews separate from full knockout route.
+Object.assign(creatureCatalogue.find(c=>c.name==='Karkinos'),{foodReviewed:'2026-12-24',habitatReviewed:'2026-12-24'});
