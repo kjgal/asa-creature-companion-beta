@@ -1,0 +1,80 @@
+{
+  "reviewed": "2026-12-25",
+  "baseline": "b0be72c2156f3e6f777632b7bce73d163f32a911",
+  "researchCandidates": [
+    "Khoron",
+    "Ravager",
+    "Diplocaulus"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Ravager"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Ravager": [
+      "https://ark.wiki.gg/wiki/Ravager",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "Diplocaulus": [
+      "https://ark.wiki.gg/wiki/Diplocaulus"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-25",
+    "source": "https://ark.wiki.gg/wiki/Ravager",
+    "access": "Individual indexed species pack-isolation instructions; direct species page unavailable.",
+    "scope": "Wording correction and qualitative tactic review only; original full-route and food review date retained. No numerical pack bonuses, restraint durations or food rankings adopted.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, firsthand official PvE restraint/input checks and independent numerical formulas remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-25",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "finding": "Fresh official-news and date-specific patch searches did not establish a further released species or implemented TLC route. Existing December release catalogue retained; numerical event rates remain delegated to the existing official-rate refresh."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Ravager"
+    ],
+    "updatedAberration": [
+      "Ravager"
+    ],
+    "addedAberration": [],
+    "qualification": "Typical habitat types only; container names do not independently locate every footprint. Full ASA map/container/revision/contributor comparison, text-similarity and firsthand official PvE checks pending.",
+    "evidence": "Ravager listed in Aberration TwitchBioLand and FertileCave entries and Astraeos BioCave entries. Biomes independently lists Ravager in the blue chamber. Existing green-region claim retained; blue-region note added without inventing an Aberrant variant."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Ravager firsthand official PvE restraint/platform controls and full map/container eligibility",
+    "Full source/revision/contributor comparison, new-creature artwork and independent numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Ravager: which current official PvE restraint setup keeps packmates away while the selected target is knocked out?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 44,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-25.cjs checks corrected Ravager tactic, retained knockout/food date, food/preparation replies, native green/blue and Astraeos cave habitat, no rendered source links and retained behavior. Baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters; anonymous Concavenator and other suggestions; metadata-only individual links and general About credits; rights findings; beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}

@@ -7757,3 +7757,6 @@ for(const name of ['Nanuqo','Silvanor','Vitryon']){
  g.tips=[...(Array.isArray(g.tips)?g.tips:[g.tips]),extra];
  g.sources.push(['ARK Community Wiki: Spoiled Meat','https://ark.wiki.gg/wiki/Spoiled_Meat']);
 }
+
+// December 25: clarify pack isolation without re-dating unreviewed food or the full route.
+Object.assign(tamingGuides.Ravager,{specialAction:"Use a bola to restrain the chosen Ravager and keep its packmates away before applying torpor. Pack bonuses make a supported target harder to subdue, so isolate it first.",tips:"Use a bola to restrain the chosen Ravager and keep its packmates away before applying torpor. Pack bonuses make a supported target harder to subdue, so isolate it first.",tacticsReviewed:'2026-12-25',tacticsProvenance:{"checked":"2026-12-25","source":"https://ark.wiki.gg/wiki/Ravager","access":"Individual indexed species pack-isolation instructions; direct species page unavailable.","scope":"Wording correction and qualitative tactic review only; original full-route and food review date retained. No numerical pack bonuses, restraint durations or food rankings adopted.","comparisonLimitations":"Full article/revision/contributor and text-similarity comparisons, firsthand official PvE restraint/input checks and independent numerical formulas remain pending. No competitor content imported or blanket rights clearance claimed."}});

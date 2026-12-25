@@ -2190,3 +2190,6 @@ creatureCatalogue.find(c=>c.name==='Griffin').availabilityReviewed='2026-12-23';
 
 // December 24: food and habitat reviews separate from full knockout route.
 Object.assign(creatureCatalogue.find(c=>c.name==='Karkinos'),{foodReviewed:'2026-12-24',habitatReviewed:'2026-12-24'});
+
+// December 25: separate tactic and habitat reviews from full-guide review.
+Object.assign(creatureCatalogue.find(c=>c.name==='Ravager'),{tacticsReviewed:'2026-12-25',habitatReviewed:'2026-12-25'});
