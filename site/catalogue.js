@@ -2193,3 +2193,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Karkinos'),{foodReviewed:'2026
 
 // December 25: separate tactic and habitat reviews from full-guide review.
 Object.assign(creatureCatalogue.find(c=>c.name==='Ravager'),{tacticsReviewed:'2026-12-25',habitatReviewed:'2026-12-25'});
+
+// December 26: separate food and habitat field reviews.
+creatureCatalogue.find(c=>c.name==='Achatina').foodReviewed='2026-12-26';
+creatureCatalogue.find(c=>c.name==='Arthropluera').habitatReviewed='2026-12-26';

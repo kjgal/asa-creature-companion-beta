@@ -1,0 +1,85 @@
+{
+  "reviewed": "2026-12-26",
+  "baseline": "462c6efd812adf14bc65f89164582e6d8eca07ee",
+  "researchCandidates": [
+    "Khoron",
+    "Arthropluera",
+    "Achatina"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Achatina"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Achatina": [
+      "https://ark.wiki.gg/wiki/Achatina",
+      "https://ark.wiki.gg/wiki/Sweet_Vegetable_Cake"
+    ],
+    "Arthropluera": [
+      "https://ark.wiki.gg/wiki/Arthropluera",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Crystalline_Swamps_(Aberration)"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-26",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Achatina",
+      "https://ark.wiki.gg/wiki/Sweet_Vegetable_Cake"
+    ],
+    "access": "Individual indexed species and cake passages; direct species page unavailable.",
+    "scope": "Qualitative ongoing cake requirement only; original knockout-route review date retained. Legacy cooldowns, food values and quantities excluded.",
+    "comparisonLimitations": "Full page/revision/contributor and text-similarity comparisons, firsthand current official PvE feeding checks and numerical formulas remain pending. No competitor content imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-26",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/ark-dragontopia-and-ark-galaxy-wars-available-now-r2572/"
+    ],
+    "finding": "Fresh official searches retain the December release and patch catalogue; no additional released species or implemented TLC route established. No numerical balance/rate values adopted."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Arthropluera"
+    ],
+    "addedAberration": [
+      "Arthropluera"
+    ],
+    "qualification": "Exact footprints and green/red/surface coverage not established. Full map/container/revision/contributor and text-similarity comparison and firsthand official PvE checks remain pending.",
+    "evidence": "Aberration BioLumCave and TwitchBioLand list Aberrant Arthropluera; Crystalline Swamps lists that variant. Blue region only adopted."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Arthropluera green/red/surface footprints and cave encounter tameability",
+    "Current firsthand Achatina feeding and full source/revision/contributor comparison",
+    "New-creature artwork and independently verified numerical formulas"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Achatina: is the continuing cake-only adult diet confirmed on current official PvE?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-26.cjs checks continuing Achatina cake advice, retained route date and food/preparation replies, new variant-specific blue Arthropluera habitat reply, unverified other regions, passive-method retention and no rendered sources; baseline comparison preserves unrelated data."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters, anonymous Concavenator and other suggestions, metadata-only individual URLs/general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}
