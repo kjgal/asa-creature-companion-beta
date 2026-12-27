@@ -1,0 +1,82 @@
+{
+  "reviewed": "2026-12-27",
+  "baseline": "ed81d0811147030a522e9fed5e137ebc4803e64c",
+  "researchCandidates": [
+    "Khoron",
+    "Ferox"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Ferox"
+  ],
+  "catalogueAdditions": [],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "sources": {
+    "Ferox": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/",
+      "https://ark.wiki.gg/wiki/Ferox"
+    ],
+    "habitats": [
+      "https://ark.wiki.gg/wiki/Ferox",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Arctic_(Genesis:_Part_1)"
+    ],
+    "Khoron": [
+      "https://ark.wiki.gg/wiki/Khoron"
+    ]
+  },
+  "provenance": {
+    "checked": "2026-12-27",
+    "sources": [
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/",
+      "https://ark.wiki.gg/wiki/Ferox"
+    ],
+    "access": "Indexed current official fix and individual species addiction passages; direct species page unavailable.",
+    "scope": "Qualitative post-tame feeding requirement fix only; original full tame-route and food review date retained. No reset procedure, exact amounts or numerical addiction/decay formulas adopted.",
+    "comparisonLimitations": "Full-page/revision/contributor and text-similarity comparison, firsthand current official PvE inputs and numerical checks remain pending. No competitor content imported or blanket clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-27",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/"
+    ],
+    "finding": "Current indexed patch title remains December 22. Added the previously unrecorded qualitative Ferox cryopod feeding fix; no additional released species or implemented TLC route established. No numerical balance/rate values adopted."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Ferox"
+    ],
+    "addedAberration": [],
+    "qualification": "Cave and Arctic context are typical terrain, not exhaustive container footprints. Full current map/container/revision/contributor comparison, text-similarity and firsthand official PvE verification pending."
+  },
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Ferox firsthand official PvE controls, complete current map eligibility and numerical addiction/feeding/decay formulas",
+    "Full source/revision/contributor comparison and new-creature artwork"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?",
+    "Ferox: does the current official client preserve the feeding requirement after cryopod redeployment as documented?"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 206,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial guides and availability-only habitat notes; not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on all materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-27.cjs checks Ferox patch tip, preserved special route and food date, food/preparation replies, Arctic cave habitat, pending other maps, absent Aberration claim and retained behavior; baseline comparison preserves unrelated records."
+  },
+  "preserved": "Original artwork/UI/bubbles/detailed encounters; anonymous Concavenator and other suggestions; metadata-only individual URLs/general About credits; rights findings; beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}

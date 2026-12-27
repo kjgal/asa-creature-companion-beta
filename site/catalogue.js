@@ -2197,3 +2197,6 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Ravager'),{tacticsReviewed:'20
 // December 26: separate food and habitat field reviews.
 creatureCatalogue.find(c=>c.name==='Achatina').foodReviewed='2026-12-26';
 creatureCatalogue.find(c=>c.name==='Arthropluera').habitatReviewed='2026-12-26';
+
+// December 27: separate post-tame patch and habitat reviews.
+Object.assign(creatureCatalogue.find(c=>c.name==='Ferox'),{patchReviewed:'2026-12-27',habitatReviewed:'2026-12-27'});
