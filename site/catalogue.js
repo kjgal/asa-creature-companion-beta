@@ -2200,3 +2200,7 @@ creatureCatalogue.find(c=>c.name==='Arthropluera').habitatReviewed='2026-12-26';
 
 // December 27: separate post-tame patch and habitat reviews.
 Object.assign(creatureCatalogue.find(c=>c.name==='Ferox'),{patchReviewed:'2026-12-27',habitatReviewed:'2026-12-27'});
+
+
+// December 28: verified Theri TLC/habitat review metadata; artwork and catalogue identity retained.
+Object.assign(creatureCatalogue.find(c=>c.name==='Therizinosaurus'),{tlcReviewed:'2026-12-28',habitatReviewed:'2026-12-28'});

@@ -1,0 +1,97 @@
+{
+  "reviewed": "2026-12-28",
+  "baseline": "876b0067e8293b4a93a350d266e8044548c6e737",
+  "researchCandidates": [
+    "Khoron",
+    "Diplocaulus",
+    "Therizinosaurus"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Therizinosaurus"
+  ],
+  "catalogueAdditions": [],
+  "addedInformationRecords": [
+    "Therizinosaurus"
+  ],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "provenance": {
+    "checked": "2026-12-28",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Therizinosaur",
+      "https://survivetheark.com/index.php?/forums/topic/774248-therizino-tlc-cerberax-and-gargantar-are-out-now/"
+    ],
+    "access": "Official September 30 release page opened; indexed individual species ASA TLC passages compared. Direct species page unavailable.",
+    "scope": "Regular ASA Therizinosaurus TLC behavior/abilities only; original knockout route, food and full-guide review date retained. Eerie, Abyssal, zombie, mission and mod variants excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive current ASA map/container checks and firsthand platform inputs remain pending. No numerical quantities, timings, effectiveness or competitor material adopted. Existing ARK/reference-art rights findings remain unresolved."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Therizinosaurus"
+    ],
+    "addedAberration": [],
+    "provenance": {
+      "checked": "2026-12-28",
+      "sources": [
+        "https://ark.wiki.gg/wiki/Therizinosaur",
+        "https://ark.wiki.gg/wiki/Biomes",
+        "https://ark.wiki.gg/wiki/Spawn_entries",
+        "https://ark.wiki.gg/wiki/Southern_Jungle"
+      ],
+      "access": "Individual indexed species, Biomes, Spawn entries and Southern Jungle passages; direct wiki pages unavailable.",
+      "evidence": "Grassland spawn-entry context and wooded Southern Jungle terrain support typical inland grassland/forest/jungle wording. Mixed-edition lists are not treated as complete ASA footprints.",
+      "scope": "Typical regular-species terrain only. Exact current map footprints, distinct variants and Aberration placement pending; no new Aberration claim.",
+      "comparisonLimitations": "Full article/revision/contributor and text-similarity comparisons, exhaustive current ASA map/container checks and firsthand platform inputs remain pending. No numerical quantities, timings, effectiveness or competitor material adopted. Existing ARK/reference-art rights findings remain unresolved."
+    }
+  },
+  "officialReview": {
+    "checked": "2026-12-28",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/",
+      "https://survivetheark.com/index.php?/forums/topic/774248-therizino-tlc-cerberax-and-gargantar-are-out-now/"
+    ],
+    "finding": "Current server listing remains v104.5 updated December 22. No additional released species or newly implemented TLC established. Filled existing September 30 Theri TLC companion coverage; future Giganotosaurus mention is not a release."
+  },
+  "otherResearch": {
+    "Diplocaulus": {
+      "sources": [
+        "https://ark.wiki.gg/wiki/Diplocaulus",
+        "https://ark.wiki.gg/wiki/Biomes",
+        "https://ark.wiki.gg/wiki/Spawn_entries"
+      ],
+      "finding": "Current original knockout/swamp guidance retained. Wild carrying advice in species text not adopted for official PvE; no numerical tables or mobile advice imported."
+    },
+    "Khoron": {
+      "sources": [
+        "https://ark.wiki.gg/wiki/Khoron"
+      ],
+      "finding": "Indexed individual species instructions still leave head transition and exact poison-stage objective ambiguous; complete written guide remains pending."
+    }
+  },
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears during the poison phase?",
+    "Therizinosaurus: confirm current controller bindings for continuous harvesting and Cross Swipe; the app uses action names pending firsthand input checks."
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "missingWrittenGuides": 1,
+    "creatureInfoRecords": 207,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial methods and availability-only entries, not full verification."
+  },
+  "pendingResearch": [
+    "Khoron complete taming sequence",
+    "Full current ASA map/container eligibility and firsthand platform bindings",
+    "Numerical formulas, full source/revision/contributor comparison and new-creature artwork"
+  ],
+  "validation": {
+    "syntax": "node --check on materialized site JavaScript.",
+    "interaction": "tests/guide-review-2026-12-28.cjs: Theri full-guide warning clarification, unchanged knockout route/date/food, food/preparation replies, TLC abilities, qualified general habitat, metadata-only references and retained behavior. Baseline comparison preserves unrelated records."
+  },
+  "preserved": "Artwork, interface/bubbles, detailed encounters, anonymous suggestions, centralized credits, rights findings, beta/noindex, relative asset paths/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}
