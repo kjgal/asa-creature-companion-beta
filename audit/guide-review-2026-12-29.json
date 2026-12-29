@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-29",
+  "baseline": "b12409c4b35e7b4cc1b9aa17c01f1fa390d6e2ab",
+  "researchCandidates": [
+    "Khoron",
+    "Megatherium"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Megatherium"
+  ],
+  "catalogueAdditions": [],
+  "provenance": {
+    "checked": "2026-12-29",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Megatherium",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Redwood_Forests_(The_Center)"
+    ],
+    "access": "Individual indexed species, Biomes, Spawn entries and Redwood Biome (The Center) passages reviewed; direct wiki pages unavailable.",
+    "scope": "Regular ASA species typical redwood and snowy terrain, not exhaustive map/container eligibility. R, VR, mission, event and mod variants excluded; no Aberration placement inferred.",
+    "evidence": "Species describes cliff knockback risk. Biomes lists Megatherium in snow, Spawn entries lists it in snow containers, and The Center redwood regional page lists it. Mixed-edition regional material is context, not proof of every current ASA spawn footprint.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparison, exhaustive ASA map/container validation and firsthand official PvE testing remain pending. No numerical tables, quantities, times, effectiveness, competitor content or artwork imported; no blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "checked": "2026-12-29",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/seasons-greetings-and-happy-holidays-2026-r2574/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "finding": "Official homepage latest item is holiday greeting; article link inaccessible directly, homepage text reviewed. Server title remains December 22. No additional released official creature or implemented TLC established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Megatherium"
+    ],
+    "addedAberration": [],
+    "qualification": "Regular ASA species typical redwood and snowy terrain, not exhaustive map/container eligibility. R, VR, mission, event and mod variants excluded; no Aberration placement inferred."
+  },
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "pendingResearch": [
+    "Khoron head transitions and exact poison-stage objective",
+    "Full current ASA map/container comparison, numerical formulas, new-creature artwork and source/revision/contributor comparison"
+  ],
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact poison-phase objective appears?"
+  ],
+  "KhoronSource": "https://ark.wiki.gg/wiki/Khoron",
+  "KhoronFinding": "Individual indexed species sequence remains ambiguous; no complete route fabricated.",
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "creatureInfoRecords": 207,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial guides and availability-only entries, not complete verification."
+  },
+  "validation": {
+    "syntax": "node --check on site JavaScript",
+    "interaction": "tests/guide-review-2026-12-29.cjs checks Megatherium preparation, preserved route/food date, habitat replies, no new Aberration claim, metadata-only sources and retained behavior."
+  },
+  "preserved": "Artwork/UI/bubbles/detailed encounters; anonymous suggestions; general About credits; rights findings; beta/noindex, relative assets/icons/manifest; official-rate workflow/manual fallback; archived Site untouched."
+}

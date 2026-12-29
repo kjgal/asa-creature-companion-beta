@@ -2204,3 +2204,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Ferox'),{patchReviewed:'2026-1
 
 // December 28: verified Theri TLC/habitat review metadata; artwork and catalogue identity retained.
 Object.assign(creatureCatalogue.find(c=>c.name==='Therizinosaurus'),{tlcReviewed:'2026-12-28',habitatReviewed:'2026-12-28'});
+
+
+// December 29: Megatherium limited preparation/habitat review; identity and artwork retained.
+Object.assign(creatureCatalogue.find(c=>c.name==='Megatherium'),{preparationReviewed:'2026-12-29',habitatReviewed:'2026-12-29'});
