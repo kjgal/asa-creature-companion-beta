@@ -2208,3 +2208,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Therizinosaurus'),{tlcReviewed
 
 // December 29: Megatherium limited preparation/habitat review; identity and artwork retained.
 Object.assign(creatureCatalogue.find(c=>c.name==='Megatherium'),{preparationReviewed:'2026-12-29',habitatReviewed:'2026-12-29'});
+
+
+// December 30: limited Procoptodon food/habitat review; artwork retained.
+Object.assign(creatureCatalogue.find(c=>c.name==='Procoptodon'),{foodReviewed:'2026-12-30',habitatReviewed:'2026-12-30'});

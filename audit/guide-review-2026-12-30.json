@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-30",
+  "baseline": "f32a1cf0722cee673033d78f01e0ef68b22eecb8",
+  "researchCandidates": [
+    "Khoron",
+    "Procoptodon"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [
+    "Procoptodon"
+  ],
+  "catalogueAdditions": [],
+  "provenance": {
+    "checked": "2026-12-30",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Procoptodon",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries",
+      "https://ark.wiki.gg/wiki/Spawn_Map_Instruction_Manual"
+    ],
+    "access": "Indexed individual species, Biomes and spawn-map manual passages reviewed; direct species/Biomes/Spawn entries pages unavailable. No new precise container footprint established.",
+    "scope": "Regular ASA official PvE species only; mixed-edition mountain/redwood/badlands context is typical terrain, not exhaustive ASA map eligibility. Distinct R, Abyssal, Eerie, mission and mod variants excluded.",
+    "evidence": "Species identifies Rare Mushrooms as preferred taming food and notes animals descending toward mountain bases. Biomes lists mountain, redwood and badlands context; spawn-map manual supplies mountain-group context. Numerical values excluded.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparison, exhaustive current ASA containers and firsthand official PvE checks pending. No competitor prose/data/artwork/code imported; numerical quantities, time and effectiveness withheld. Existing unresolved ARK/reference-art rights findings retained."
+  },
+  "officialReview": {
+    "checked": "2026-12-30",
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "finding": "Fresh official homepage latest item remains holiday greeting; current patch listing December 22. No additional released official species or implemented TLC established."
+  },
+  "habitats": {
+    "updatedGeneral": [
+      "Procoptodon"
+    ],
+    "addedAberration": []
+  },
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "Khoron": {
+    "source": "https://ark.wiki.gg/wiki/Khoron",
+    "finding": "Fresh indexed species text still ambiguous about head transitions and exact poison objective; no route fabricated."
+  },
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact poison-phase objective appears?"
+  ],
+  "pendingResearch": [
+    "Khoron sequence",
+    "Precise current ASA map/container eligibility, firsthand controls, numerical formulas, new-creature artwork and full source/revision/contributor comparison"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "creatureInfoRecords": 207,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Partial guides and availability notes included; not full verification."
+  },
+  "validation": {
+    "syntax": "node --check on site JavaScript",
+    "interaction": "tests/guide-review-2026-12-30.cjs checks Procoptodon food preference, preserved route/date/preparation, foothill habitat and retained behavior; preservation comparison excludes only intended fields."
+  },
+  "preserved": "Artwork, UI/bubbles, detailed encounters, anonymous suggestions, general About credits/metadata-only individual sources, rights findings, beta/noindex, relative assets/icons/manifest, official-rate workflow/manual fallback; archived Site untouched."
+}
