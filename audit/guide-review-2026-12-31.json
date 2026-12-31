@@ -1,0 +1,56 @@
+{
+  "reviewed": "2026-12-31",
+  "baseline": "52d53319ec59a7a898411ba1f66ad1f5fa9a5a90",
+  "researchCandidates": [
+    "Khoron",
+    "Dimetrodon"
+  ],
+  "addedGuides": [],
+  "updatedGuides": [],
+  "catalogueAdditions": [],
+  "habitats": {
+    "updatedGeneral": [],
+    "addedAberration": []
+  },
+  "sources": {
+    "official": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "species": [
+      "https://ark.wiki.gg/wiki/Khoron",
+      "https://ark.wiki.gg/wiki/Dimetrodon"
+    ],
+    "habitat": [
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ]
+  },
+  "officialReview": "Fresh homepage still latest holiday message dated December 24; indexed server patch title December 22. No new released official species or implemented TLC established.",
+  "findings": {
+    "Dimetrodon": "Existing regular knockout, health/torpor caution, food and qualified swamp habitat retained. No new reliable current container evidence to extend existing Aberrant blue/Bioluminescent note. Legacy numeric, wild carrying and corpse-feeding procedures not adopted.",
+    "Khoron": "Fresh individual indexed species text leaves head transitions and exact poison objective unclear. Written guide remains pending."
+  },
+  "access": "Official homepage opened; indexed individual species and Biomes passages reviewed. Direct Dimetrodon page unavailable; fresh targeted Spawn entries search did not retrieve qualifying new regional evidence.",
+  "comparisonLimitations": "Full page/revision/contributor, text similarity, exhaustive ASA map/container eligibility and firsthand official PvE checks remain pending. No competitor content, data, artwork, code or unverified numerical formulas adopted.",
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact objective appears in the poison phase?"
+  ],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "creatureInfoRecords": 207,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial guides and availability-only notes; full verification incomplete."
+  },
+  "validation": {
+    "syntax": "node --check on materialized site JavaScript",
+    "interaction": "tests/guide-review-2026-12-31.cjs retains prior focused checks and adds Dimetrodon guide/food/preparation and regular-versus-Aberrant habitat response assertions.",
+    "preservation": "All site source files unchanged from baseline; README/licensing changes append-only."
+  },
+  "preserved": "Artwork, interface/bubbles/detailed encounters; anonymous suggestions; centralized About credits and metadata-only individual references; beta/noindex, relative assets/icons/manifest; official-rate workflow/manual fallback; archived Site untouched."
+}
