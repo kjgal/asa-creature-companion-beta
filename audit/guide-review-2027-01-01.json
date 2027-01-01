@@ -1,0 +1,69 @@
+{
+  "reviewed": "2027-01-01",
+  "baseline": "7b8b304522cc8490aed0c67954cb5aa1797b6a2d",
+  "researchCandidates": [
+    "Khoron",
+    "Parasaur"
+  ],
+  "updatedGuides": [
+    "Parasaur"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "addedInformationRecords": [
+    "Parasaur"
+  ],
+  "habitats": {
+    "updatedGeneral": [
+      "Parasaur"
+    ],
+    "addedAberration": []
+  },
+  "provenance": {
+    "checked": "2027-01-01",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Parasaur",
+      "https://ark.wiki.gg/wiki/Basic_Kibble",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "access": "Indexed individual species, Basic Kibble, Biomes and The Island beach spawn-entry passages reviewed; direct species page unavailable.",
+    "scope": "Regular ASA official PvE Parasaur only. Tek, Aberrant, X, R, zombie, mission, mobile and mod variants excluded. Mixed-edition references do not establish every ASA map footprint.",
+    "comparisonLimitations": "Full page/revision/contributor and text-similarity comparisons, exhaustive current ASA containers and firsthand official PvE checks remain pending. No numerical quantities, timers or effectiveness adopted; no competitor content/artwork/code imported or blanket rights clearance claimed."
+  },
+  "officialReview": {
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/articles.html/ark-2026-content-year-in-review-r2575/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "finding": "Fresh homepage latest item is 2026 year-in-review; linked article unavailable directly. Current patch title remains December 22. No additional released official creature or implemented TLC established."
+  },
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "Khoron": {
+    "source": "https://ark.wiki.gg/wiki/Khoron",
+    "finding": "Indexed species sequence still ambiguous; complete route pending."
+  },
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact poison-stage objective appears?"
+  ],
+  "pendingResearch": [
+    "Khoron sequence",
+    "Full current ASA map/container comparison, firsthand inputs, numerical formulas, new-creature artwork and full source/revision/contributor comparison"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "creatureInfoRecords": 208,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Partial methods and availability-only entries included; not full verification."
+  },
+  "validation": {
+    "syntax": "node --check on site JavaScript",
+    "interaction": "tests/guide-review-2027-01-01.cjs checks Parasaur restraint/food/preparation/habitat replies, metadata-only references and retained behavior; preservation comparison protects unrelated records."
+  },
+  "preserved": "Artwork/UI/bubbles/detailed encounters; anonymous suggestions and general About credits; rights findings; beta/noindex, relative assets/icons/manifest, official-rate workflow/manual fallback; archived Site untouched."
+}

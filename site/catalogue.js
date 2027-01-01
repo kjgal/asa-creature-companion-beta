@@ -2212,3 +2212,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Megatherium'),{preparationRevi
 
 // December 30: limited Procoptodon food/habitat review; artwork retained.
 Object.assign(creatureCatalogue.find(c=>c.name==='Procoptodon'),{foodReviewed:'2026-12-30',habitatReviewed:'2026-12-30'});
+
+
+// January 1: limited Parasaur review metadata; artwork retained.
+Object.assign(creatureCatalogue.find(c=>c.name==='Parasaur'),{restraintReviewed:'2027-01-01',habitatReviewed:'2027-01-01'});
