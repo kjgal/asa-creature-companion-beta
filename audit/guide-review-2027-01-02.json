@@ -1,0 +1,67 @@
+{
+  "reviewed": "2027-01-02",
+  "baseline": "1140102d88f867e8642d9f28ce387519fb2fa1fd",
+  "researchCandidates": [
+    "Khoron",
+    "Triceratops"
+  ],
+  "updatedGuides": [
+    "Triceratops"
+  ],
+  "addedGuides": [],
+  "catalogueAdditions": [],
+  "addedInformationRecords": [
+    "Triceratops"
+  ],
+  "habitats": {
+    "updatedGeneral": [
+      "Triceratops"
+    ],
+    "addedAberration": []
+  },
+  "provenance": {
+    "checked": "2027-01-02",
+    "sources": [
+      "https://ark.wiki.gg/wiki/Triceratops",
+      "https://ark.wiki.gg/wiki/Biomes",
+      "https://ark.wiki.gg/wiki/Spawn_entries"
+    ],
+    "access": "Individual indexed species and beach spawn entries reviewed; direct species page unavailable. Biomes search did not establish additional qualifying terrain.",
+    "scope": "Regular ASA official PvE Triceratops only. Tek, skeletal, corrupted, mission, mobile and mod variants excluded. Species-page non-ASA absence text applies to variants, not the regular species; no all-map assertion.",
+    "comparisonLimitations": "Full article/revision/contributor and text-similarity comparison, exhaustive current ASA container coverage and firsthand inputs remain pending. No numerical quantities, times or effectiveness adopted. No competitor text/data/artwork/code imported; unresolved ARK/reference-art rights findings retained."
+  },
+  "officialReview": {
+    "sources": [
+      "https://survivetheark.com/",
+      "https://survivetheark.com/index.php?/forums/topic/773786-asa-server-patch-notes-server-v1045-updated-12222026/"
+    ],
+    "finding": "Fresh homepage latest item remains 2026 year-in-review. Server listing remains December 22. No additional released official species or implemented TLC established."
+  },
+  "Khoron": {
+    "source": "https://ark.wiki.gg/wiki/Khoron",
+    "finding": "Individual indexed species sequence remains ambiguous. Other search results not adopted as a substitute for requested wiki/official verification."
+  },
+  "ownerConfirmationTopics": [
+    "Khoron: which head remains active after each knockout, and what exact poison-stage objective appears?"
+  ],
+  "remainingWithoutWrittenGuide": [
+    "Khoron"
+  ],
+  "pendingResearch": [
+    "Khoron sequence",
+    "Precise ASA map/container coverage, firsthand controls, numerical formulas, new-creature artwork and full source/revision/contributor comparison"
+  ],
+  "coverage": {
+    "catalogue": 212,
+    "writtenGuides": 211,
+    "creatureInfoRecords": 209,
+    "generalHabitatAvailabilityEntries": 212,
+    "aberrationHabitatEntries": 45,
+    "qualification": "Includes partial guides and availability notes; full verification incomplete."
+  },
+  "validation": {
+    "syntax": "node --check on site JavaScript",
+    "interaction": "tests/guide-review-2027-01-02.cjs checks Trike charge/food/preparation/habitat replies, retained behavior and metadata-only individual references; baseline comparison protects unrelated records."
+  },
+  "preserved": "Artwork/UI/bubbles/detailed encounters, anonymous suggestions, general About credits, rights findings, beta/noindex, relative assets/icons/manifest and official-rate workflow/manual fallback; archived Site untouched."
+}

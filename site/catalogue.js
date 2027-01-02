@@ -2216,3 +2216,7 @@ Object.assign(creatureCatalogue.find(c=>c.name==='Procoptodon'),{foodReviewed:'2
 
 // January 1: limited Parasaur review metadata; artwork retained.
 Object.assign(creatureCatalogue.find(c=>c.name==='Parasaur'),{restraintReviewed:'2027-01-01',habitatReviewed:'2027-01-01'});
+
+
+// January 2: limited Trike behavior/habitat review; identity and artwork retained.
+Object.assign(creatureCatalogue.find(c=>c.name==='Triceratops'),{behaviorReviewed:'2027-01-02',habitatReviewed:'2027-01-02'});
